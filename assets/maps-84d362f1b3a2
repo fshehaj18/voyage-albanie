@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style type="text/css">
+      html, body, #mapDiv {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="mapDiv"></div>
+      
+    <script nonce="TzlIdHIi18zDePEaUx7c1g">
+      function onEmbedLoad() {
+        initEmbed([null,null,null,null,null,[[[2,"categorical-search-results-injection",null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,11,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,1]]]],null,null,[[null,"St. Him Kolli, Myslym Shyr",null,null,[[["1391666831425213577","13235899787831318058"],"/g/11y32jnh04",null,[413247907,198070241],null,null,null,null,null,null,null,null,null,null,"gcid:holiday_apartment_rental"],[["1391666787858866567","8224173006246118680"],"/g/11m_82xhs_",null,[413254757,198106693],null,null,null,null,null,null,null,null,null,null,"gcid:cultural_landmark"],[["1391666162256867133","7937493254423493311"],"/g/11y84f0zly",null,[413245356,198095347],null,null,null,null,null,null,null,null,null,null,"gcid:car_rental_agency"],[["1391666767654044671","16739965610336451501"],"/g/11rtrznp7t",null,[413251546,198118898],null,null,null,null,null,null,null,null,null,null,"gcid:holiday_apartment_rental"],[["1391667145924857101","9051622902824486169"],"/g/11yb1mshdg",null,[413234819,198133857],null,null,null,null,null,null,null,null,null,null,"gcid:breakfast_restaurant"],[["1391666534826885139","16062021976387850374"],"/g/11p2ddj7nr",null,[413254037,198113585],null,null,null,null,null,null,null,null,null,null,"gcid:holiday_apartment_rental"],[["1391666161018726183","4719652594867863447"],"/g/11mz49zl9b",null,[413247379,198120744],null,null,null,null,null,null,null,null,null,null,"gcid:internal_medicine_ward"],[["1391666343287266015","15745146648872831351"],"/g/11wflcgtsh",null,[413252691,198112605],null,null,null,null,null,null,null,null,null,null,"gcid:coworking_space"],[["1391666190045928141","17361075935822698942"],"/g/11w1vpc6m0",null,[413247910,198111897],null,null,null,null,null,51,null,null,null,null,"gcid:vacation_rental"],[["1391666190045928141","17076549995816626577"],"/g/11_05vyjph",null,[413247910,198111878],null,null,null,null,null,51,null,null,null,null,"gcid:vacation_rental"],[["1391666192667207289","1523343796800302"],"/g/11l5fw5j6l",null,[413252831,198113930],null,null,null,null,null,null,null,null,null,null,"gcid:marketing_agency"],[["1391666190045928141","11824090641948496405"],"/g/11_0gk9bjf",null,[413248787,198129807],null,null,null,null,null,51,null,null,null,null,"gcid:vacation_rental"],[["1391667091936013091","7122560061274359329"],"/g/11v6zj64_w",null,[413263232,198109004],null,null,null,null,null,null,null,null,null,null,"gcid:supermarket"],[["1391666189250042271","4439120536027864461"],"/g/11nbzy7rdj",null,[413252602,198120193],null,null,null,null,null,51,null,null,null,null,"gcid:vacation_rental"],[["1391666162829986637","4954056121981512913"],"/g/11vwndr4pd",null,[413250844,198096914],null,null,null,null,null,null,null,null,null,null,"gcid:dance_school"]],3,null,1,null,null,null,null,[[],0.1541231870651245],null,null,null,1]]],null,["en_US"],[null,null,null,"/maps/api/js/ApplicationService.GetEntityDetails","/maps/embed/upgrade204",null,"/maps/embed/record204"],null,null,null,null,null,null,null,null,"SIgla6SqDt_4kdUPtvizgQ4",null,null,null,[[[2996.262522836469,19.8102049,41.32490255],[0,0,0],null,13.10000038146973],10,0,null,null,["St. Him Kolli, Myslym Shyr"]],null,null,null,0,null,null,null,null,null,null,[1]]);
+      }
+      function onApiLoad() {
+        var embed = document.createElement('script');
+        embed.src = "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js";
+        document.body.appendChild(embed);
+      }
+    </script>
+    <link rel="preload" href="https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js" nonce="TzlIdHIi18zDePEaUx7c1g" as="script" />
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&amp;paint_origin=&amp;libraries=geometry,search&amp;v=weekly&amp;loading=async&amp;language=en_US&amp;experimentation=allowed&amp;callback=onApiLoad" nonce="TzlIdHIi18zDePEaUx7c1g" async defer></script>
+  </body>
+</html>

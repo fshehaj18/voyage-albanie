@@ -1,0 +1,26 @@
+# Local submissions and machine-specific configuration
+/.data/
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+
+# Keep capture tools and the manifests needed by the server; omit raw snapshots
+# and generated screenshots/reports from the repository.
+/reference/*
+!/reference/*.mjs
+!/reference/pages.json
+!/reference/assets.json
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

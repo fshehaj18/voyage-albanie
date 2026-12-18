@@ -1,0 +1,72 @@
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 300;
+  src: url("/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4W61O4i0Fg-e346ebc1e501.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 400;
+  src: url("/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4i0Fg-44bcaef761bb.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 500;
+  src: url("/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1O4i0Fg-079682bb9467.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 600;
+  src: url("/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yO4i0Fg-16c952663196.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 700;
+  src: url("/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyO4i0Fg-e5944c05d938.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 800;
+  src: url("/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyO4i0Fg-a626f753e2bf.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  src: url("/assets/pxiByp8kv8JHgFVrLDz8Z1JlEA-1e4f7badc829.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  src: url("/assets/pxiEyp8kv8JHgFVrJJnedw-87878e437069.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  src: url("/assets/pxiByp8kv8JHgFVrLGT9Z1JlEA-58f0be7d5f69.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  src: url("/assets/pxiByp8kv8JHgFVrLEj6Z1JlEA-2ede32600570.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  src: url("/assets/pxiByp8kv8JHgFVrLCz7Z1JlEA-b6181e68eb53.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 800;
+  src: url("/assets/pxiByp8kv8JHgFVrLDD4Z1JlEA-3088874f57ea.ttf") format('truetype');
+}

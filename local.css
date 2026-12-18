@@ -1,0 +1,23 @@
+.e-con.e-parent{--e-con-lazyload:0}
+.elementor-invisible{visibility:visible}
+.local-form-status{margin-top:14px;font:500 14px/1.6 sans-serif;color:#4f10e9}
+.local-form-status:empty{display:none}
+.local-form-status[data-error="true"]{color:#b42318}
+.local-results{margin:0;background:#faf8ff;color:#170d44;font:16px/1.7 system-ui,sans-serif}
+.local-results main{max-width:1000px;margin:auto;padding:48px 24px}
+.local-results a{color:#560cf1}.local-results article{padding:18px 24px;background:white;border-radius:12px;margin:18px 0;border:1px solid #e7dffc}
+.local-results input{padding:12px;font:inherit;max-width:70%;border:1px solid #d4c4f1;border-radius:5px}
+.local-results button{padding:13px 20px;background:#560cf1;color:white;border:0;border-radius:5px;font:inherit}
+.local-lightbox{border:0;background:#130724ed;color:white;padding:50px;max-width:95vw;max-height:95vh}.local-lightbox::backdrop{background:#000b}
+.local-lightbox img{max-width:80vw;max-height:75vh;object-fit:contain}.local-lightbox button{position:absolute;right:12px;top:8px;background:white;border:0;border-radius:50%;width:32px;height:32px;font-size:24px}
+.wishlist-toggle.local-saved{color:#560cf1}.wishlist-toggle.local-saved svg{fill:#d7c7ff}
+.local-support{position:fixed;right:25px;bottom:25px;z-index:999;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.local-support button{border:0;border-radius:50%;background:#a886cd;color:white;width:44px;height:44px;font-size:22px;box-shadow:0 5px 30px #0002;cursor:pointer}
+.local-support nav{background:white;padding:14px 20px;border-radius:12px;box-shadow:0 5px 30px #0002}.local-support nav[hidden]{display:none}.local-support a{display:block;color:#560cf1;margin:8px 0}
+body.mobile-menu-visible .local-support{visibility:hidden}
+:focus-visible{outline:3px solid #a886cd;outline-offset:3px}
+.wpte__select-field.local-open .wpte__select-options{display:block!important;visibility:visible!important;opacity:1!important;transform:translateY(0) scaleY(1)!important;z-index:50}
+.trp-floating-switcher:focus-within .trp-switcher-dropdown-list,.trp-floating-switcher:hover .trp-switcher-dropdown-list{display:block;visibility:visible;opacity:1}
+.trp-language-item__current{pointer-events:auto;cursor:pointer}
+.wpte-tabs-container .nb-tab-trigger{pointer-events:auto;position:relative;z-index:1;cursor:pointer}
+.wte_enquiry_contact_form .country-holder{display:block!important}

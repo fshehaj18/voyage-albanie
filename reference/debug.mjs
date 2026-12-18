@@ -1,0 +1,10 @@
+import {chromium} from 'playwright';
+const browser=await chromium.launch({headless:true});const page=await browser.newPage({viewport:{width:1440,height:1000}});
+await page.goto('http://localhost:4175',{waitUntil:'networkidle'});
+console.log(await page.evaluate(()=>({headers:[...document.querySelectorAll('header,[data-elementor-type="header"],.tg-header-height,.tg-hero-area')].map(e=>({cls:e.className,html:e.outerHTML.slice(0,180),rect:e.getBoundingClientRect().toJSON(),style:{position:getComputedStyle(e).position,display:getComputedStyle(e).display,transform:getComputedStyle(e).transform}})),js:[...document.scripts].map(e=>e.src)})));
+await page.screenshot({path:'voyage-albanie/reference/local-top.png'});
+await page.locator('.menu-tigger').click();console.log('panel',await page.locator('.offCanvas__info').getAttribute('class'));
+await page.locator('.menu-close button').click({timeout:2000}).catch(e=>console.log('Close failure',e.message.slice(0,200)));console.log('closed',await page.locator('.offCanvas__info').getAttribute('class'));
+await page.setViewportSize({width:390,height:844});await page.goto('http://localhost:4175',{waitUntil:'networkidle'});await page.locator('.mobile-nav-toggler').click();console.log('mobile opened',await page.locator('body').getAttribute('class'));console.log('links',await page.locator('.tgmobile__menu-outer a').count());
+await page.screenshot({path:'voyage-albanie/reference/local-mobile-menu.png'});
+await browser.close();

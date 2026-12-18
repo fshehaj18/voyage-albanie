@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style type="text/css">
+      html, body, #mapDiv {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="mapDiv"></div>
+      
+    <script nonce="cM2uFI2nxFpGiFbk0wHwaQ">
+      function onEmbedLoad() {
+        initEmbed([null,null,null,null,null,[[[2,"spotlit",null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,11,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,1]]]],null,null,[[null,null,null,null,null,null,null,null,null,null,null,null,null,[[["1388469708184865825","446538979805781585"],"/g/1ptxxdsk9",null,[402163195,194732894],null,null,null,null,null,null,null,null,null,null,"gcid:tourist_attraction"],0,0,null,null,0,null,0,0]]]],null,["en","us"],[null,null,null,"/maps/api/js/ApplicationService.GetEntityDetails","/maps/embed/upgrade204",null,"/maps/embed/record204"],null,null,null,null,null,null,null,null,"SYgla4z7G5rGkdUP8JPP6A4",null,null,null,[[[7815.020264510057,19.4732894,40.2163195],null,null,13.10000038146973],null,1,[["0x1344d5d7d9bfcc21:0x6326cd615b05e51","Grama Bay, Dukat i Ri 9401, Albania",[40.2163195,19.4732894],"446538979805781585"],"Grama Bay",["Dukat i Ri 9401","Albania"],4.699999809265137,"259 reviews",null,null,"+355 69 385 9055",null,null,null,["/url?q=http://gramabay.al/\u0026opi=79508299\u0026sa=U\u0026ved=2ahUKEwjMw8uW192YAxUaY6QEHfDJE-0Q61goDnoECAEQEg\u0026usg=AOvVaw3sMaq0beHBpvBA3EwD-Oj8","gramabay.al",null,"2ahUKEwjMw8uW192YAxUaY6QEHfDJE-0Q61goDnoECAEQEg"],"Tourist attraction","Dukat i Ri 9401, Albania",null,null,null,null,null,null,null,null,null,null,null,null,null,"ChIJIcy_2dfVRBMRUV6wFdZsMgY",null,null,"2ahUKEwjMw8uW192YAxUaY6QEHfDJE-0Q8BcoAHoECAEQAQ",null,null,["tel:+355693859055"],null,null,null,1,["2ahUKEwjMw8uW192YAxUaY6QEHfDJE-0QqtMBKAh6BAgBEAo",["8FGX6F8F+G8"],["6F8F+G8 Dukat i Ri, Albania"],1],[[["Friday",5,[2026,12,18],[["Open 24 hours",[[],[]]]],0,1],["Saturday",6,[2026,12,19],[["Open 24 hours",[[],[]]]],0,1],["Sunday",7,[2026,12,20],[["Open 24 hours",[[],[]]]],0,1],["Monday",1,[2026,12,21],[["Open 24 hours",[[],[]]]],0,1],["Tuesday",2,[2026,12,22],[["Open 24 hours",[[],[]]]],0,1],["Wednesday",3,[2026,12,23],[["Open 24 hours",[[],[]]]],0,1],["Thursday",4,[2026,12,24],[["Open 24 hours",[[],[]]]],0,1]],[["Friday",5,[2026,12,18],[["Open 24 hours",[[],[]]]],0,1],0,1,null,["Open 24 hours",[[0,13,[null,[4281040703,4285388172]]]]],["Open 24 hours",[[0,13,[null,[4281040703,4285388172]]]]],null,[24],["Open",[[0,4,[null,[4281040703,4285388172]]]]]],5,null,null,null,1]]],null,null,null,0,null,null,null,null,null,null,[1]]);
+      }
+      function onApiLoad() {
+        var embed = document.createElement('script');
+        embed.src = "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js";
+        document.body.appendChild(embed);
+      }
+    </script>
+    <link rel="preload" href="https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js" nonce="cM2uFI2nxFpGiFbk0wHwaQ" as="script" />
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&amp;paint_origin=&amp;libraries=geometry,search&amp;v=weekly&amp;loading=async&amp;language=en&amp;region=us&amp;experimentation=allowed&amp;callback=onApiLoad" nonce="cM2uFI2nxFpGiFbk0wHwaQ" async defer></script>
+  </body>
+</html>

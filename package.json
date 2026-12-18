@@ -1,0 +1,21 @@
+{
+  "name": "voyage-albanie-local",
+  "version": "1.0.0",
+  "description": "Local reproduction of the public Voyage Albanie website",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "check": "node --check server.mjs && node --check local.js",
+    "audit:pages": "node reference/audit.mjs",
+    "check:repo": "node reference/check-repository.mjs",
+    "test:browser": "node reference/verify.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}

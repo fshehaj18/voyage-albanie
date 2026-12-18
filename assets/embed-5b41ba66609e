@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style type="text/css">
+      html, body, #mapDiv {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="mapDiv"></div>
+      
+    <script nonce="mX7zr2HTxCmb7e-JL68uTw">
+      function onEmbedLoad() {
+        initEmbed([null,null,null,null,null,[[[2,"spotlit",null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,11,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,1]]]],null,null,[[null,null,null,null,null,null,null,null,null,null,null,null,null,[[["1394758351481534563","6148791911399870411"],"/g/11t7bx493d",null,[401292237,196512781],null,null,null,null,null,null,null,null,null,null,"gcid:tourist_attraction"],0,0,null,null,0,null,0,0]]]],null,["en",""],[null,null,null,"/maps/api/js/ApplicationService.GetEntityDetails","/maps/embed/upgrade204",null,"/maps/embed/record204"],null,null,null,null,null,null,null,null,"SYgla8r9J_z-7M8Pjd6p8Ak",null,null,null,[[[860.5752748796185,19.6512781,40.1292237],[0,0,0],null,13.10000038146973],null,1,[["0x135b2d54b790f863:0x5554e5aa6cc8cfcb","4MH2+MG Pirate Cave, Dhërmi",[40.1292237,19.6512781],"6148791911399870411"],"Pirate Cave",["4MH2+MG","Dhërmi"],4.699999809265137,"172 reviews",null,null,null,null,null,null,null,"Tourist attraction","4MH2+MG, Dhërmi",null,null,null,null,null,null,null,null,null,null,null,null,null,"ChIJY_iQt1QtWxMRy8_IbKrlVFU",null,null,"2ahUKEwiKxteW192YAxV8P_sDHQ1vCp4Q8BcoAHoECAEQAQ",null,null,null,null,null,null,1]],null,null,null,0,null,null,null,null,null,null,[1]]);
+      }
+      function onApiLoad() {
+        var embed = document.createElement('script');
+        embed.src = "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js";
+        document.body.appendChild(embed);
+      }
+    </script>
+    <link rel="preload" href="https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/init_embed.js" nonce="mX7zr2HTxCmb7e-JL68uTw" as="script" />
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&amp;paint_origin=&amp;libraries=geometry,search&amp;v=weekly&amp;loading=async&amp;language=en&amp;experimentation=allowed&amp;callback=onApiLoad" nonce="mX7zr2HTxCmb7e-JL68uTw" async defer></script>
+  </body>
+</html>

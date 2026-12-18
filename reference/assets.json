@@ -1,0 +1,2117 @@
+{
+  "source": "https://voyage-albanie.al",
+  "assets": [
+    {
+      "url": "https://voyage-albanie.al/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "local": "/assets/jquery-min-109c7fa5f1f6.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "local": "/assets/jquery-migrate-min-e85cc75046bb.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/inc/animejs/js/animejs.min.js?ver=3.2.1",
+      "local": "/assets/animejs-min-9600603ff8c8.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/inc/animejs/js/animejs-scrollmagic.min.js?ver=3.2.1",
+      "local": "/assets/animejs-scrollmagic-min-5d3bdfaa6661.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/inc/animejs/js/animejs-data-attr-helper.js?ver=1.0.0",
+      "local": "/assets/animejs-data-attr-helper-0b4a24dfdd25.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/inc/animejs/js/animejs-helper.js?ver=1.0.0",
+      "local": "/assets/animejs-helper-0eabd9b10447.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.3",
+      "local": "/assets/webpack-runtime-min-c2ce6999428e.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.3",
+      "local": "/assets/frontend-modules-min-96ada00148b6.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+      "local": "/assets/core-min-eedc9df51f69.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.3",
+      "local": "/assets/frontend-min-9f6b4337d3ef.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/js/frontend.js?ver=1795172677",
+      "local": "/assets/frontend-b6ffa85d7866.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/bootstrap.min.js?ver=5.3.2",
+      "local": "/assets/bootstrap-min-e671ef0ce603.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/flatpicker.js?ver=4.6.13",
+      "local": "/assets/flatpicker-66d9849c3818.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/jquery.appear.js?ver=1.0.0",
+      "local": "/assets/jquery-appear-1ee1fe09ea11.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/isotope.pkgd.min.js?ver=3.0.5",
+      "local": "/assets/isotope-pkgd-min-eeebdde1ec50.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/jquery.odometer.min.js?ver=0.4.8",
+      "local": "/assets/jquery-odometer-min-689f8381ee8b.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+      "local": "/assets/imagesloaded-min-402d88d2c9ea.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/nice-select.js?ver=1.0",
+      "local": "/assets/nice-select-90b9a1ce1155.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/jquery.magnific-popup.min.js?ver=1.1.0",
+      "local": "/assets/jquery-magnific-popup-min-03194fec7443.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/swiper-bundle.min.js?ver=6.5.0",
+      "local": "/assets/swiper-bundle-min-4f69d57e9530.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/wow.min.js?ver=1.1.3",
+      "local": "/assets/wow-min-bdf8047df8fc.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/js/main.js?ver=1.0.0",
+      "local": "/assets/main-23615b9edafe.js",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/assets/lib/owl-carousel-2.3.4/owl.carousel.css?ver=2.3.4",
+      "local": "/assets/owl-carousel-adcf38be7c8c.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/assets/lib/dropzone/dropzone.min.css?ver=5.9.2",
+      "local": "/assets/dropzone-min-fe6e9df7e4ca.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/dist/public/wte-public.css?ver=1797370687",
+      "local": "/assets/wte-public-12280e105b7f.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/dist/public/coupon-banner.css?ver=1797370687",
+      "local": "/assets/coupon-banner-abe241e3ee12.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.6",
+      "local": "/assets/styles-80b0ea0bbf69.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/translatepress-multilingual/assets/css/trp-language-switcher-v2.css?ver=3.4.3",
+      "local": "/assets/trp-language-switcher-v2-59459a1ce5cd.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/chaty/dist/css/style.css?ver=3.6.51780394754",
+      "local": "/assets/style-2f35e247b2bb.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/css/tourex-widgets.css?ver=1.4.2",
+      "local": "/assets/tourex-widgets-97bbf4ab429a.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/css/swiper.min.css?ver=1.4.2",
+      "local": "/assets/swiper-min-5514f4e85fb3.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1797371079",
+      "local": "/assets/custom-frontend-min-4e9691633fa0.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-6762.css?ver=1797371081",
+      "local": "/assets/post-6762-78a07e79625e.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/dist/blocks/index.css?ver=1797370687",
+      "local": "/assets/index-4cf7f6eee8e1.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.4.3",
+      "local": "/assets/widget-spacer-min-f5b83a914cc1.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.3",
+      "local": "/assets/widget-image-min-5353eeaa32f1.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.3",
+      "local": "/assets/widget-heading-min-99e777ad0f83.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-6765.css?ver=1797424820",
+      "local": "/assets/post-6765-f277e89662dd.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/base-desktop.css?ver=6b21b4d04f948",
+      "local": "/assets/base-desktop-ab2699c96221.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/base-mobile.css?ver=6b21b4d04f948",
+      "local": "/assets/base-mobile-b413e5639f4f.css",
+      "done": true
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Poppins%3A300%2C400%2C500%2C600%2C700%2C800%7COutfit%3A300%2C400%2C500%2C600%2C700%2C800&subset=latin%2Clatin-ext&ver=1.0.0",
+      "local": "/assets/css-d57f323f97df.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/animate.min.css?ver=1.0.0",
+      "local": "/assets/animate-min-b9de0e90768a.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/flatpicker.css?ver=1.0.0",
+      "local": "/assets/flatpicker-2215483b9bd5.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/odometer.css?ver=1.0.0",
+      "local": "/assets/odometer-a87f4c7867db.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/bootstrap.min.css?ver=5.3.2",
+      "local": "/assets/bootstrap-min-2e931df1d10c.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/fontawesome-all.min.css?ver=6.0.0",
+      "local": "/assets/fontawesome-all-min-acada41b696e.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/magnific-popup.css?ver=1.0.0",
+      "local": "/assets/magnific-popup-3cdff0234cbf.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/swiper-bundle.min.css?ver=6.5.0",
+      "local": "/assets/swiper-bundle-min-da3d1ee71746.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/tourex-custom.css?ver=1.0.0",
+      "local": "/assets/tourex-custom-8a2a33e614dd.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/tourex-unit.css?ver=1.0.0",
+      "local": "/assets/tourex-unit-9fbf4a68a6ae.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/blog-default.css?ver=1.0.0",
+      "local": "/assets/blog-default-92d99924500d.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/default.css?ver=1.0.0",
+      "local": "/assets/default-e159bd5fa5d4.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/style.css?ver=1.0.0",
+      "local": "/assets/style-0f869962a510.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/style.css?ver=1.0.0",
+      "local": "/assets/style-09e92c6b8f07.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/css/color.schemes.css?ver=7.1.5",
+      "local": "/assets/color-schemes-0a0b98c08e1c.css",
+      "done": true
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+      "local": "/assets/css-8dbc24682e11.css",
+      "done": true
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+      "local": "/assets/css-4ae34f319c31.css",
+      "done": true
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Outfit:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+      "local": "/assets/css-1b0ca12d635e.css",
+      "done": true
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap",
+      "local": "/assets/css-b2d21c0162c6.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/cropped-Untitled-design-17-1-32x32.png",
+      "local": "/assets/cropped-Untitled-design-17-1-32x32-e48a16e2b14d.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/cropped-Untitled-design-17-1-192x192.png",
+      "local": "/assets/cropped-Untitled-design-17-1-192x192-7df71a8daf96.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/cropped-Untitled-design-17-1-180x180.png",
+      "local": "/assets/cropped-Untitled-design-17-1-180x180-736e439c186a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-138.css?ver=1797371080",
+      "local": "/assets/post-138-3eeb7c522041.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.4.3",
+      "local": "/assets/widget-divider-min-2ff2de3a2bc7.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-154.css?ver=1797371081",
+      "local": "/assets/post-154-534ceb9ac0e2.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/custom-widget-icon-list.min.css?ver=1797371080",
+      "local": "/assets/custom-widget-icon-list-min-1f8fc54ec0f2.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.4.3",
+      "local": "/assets/widget-social-icons-min-ab197b2f8abb.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/custom-apple-webkit.min.css?ver=1797371079",
+      "local": "/assets/custom-apple-webkit-min-613d9703712e.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/assets/lib/nouislider/nouislider.min.css?ver=2.3.4",
+      "local": "/assets/nouislider-min-4f7959abb3ef.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-390.css?ver=1797371081",
+      "local": "/assets/post-390-8c5e2a231156.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/assets/css/style.css?ver=7.1.5",
+      "local": "/assets/style-c5363487db4d.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2.png",
+      "local": "/assets/Untitled-design-2-8b7b054195cb.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-18.png",
+      "local": "/assets/Untitled-design-18-d7893d065793.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/TOP-LEFT.png",
+      "local": "/assets/TOP-LEFT-dab5d6efb648.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/BOTTOM-LEFT.png",
+      "local": "/assets/BOTTOM-LEFT-d7ac89053ead.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-6.png",
+      "local": "/assets/Untitled-design-6-4e2d585c2050.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/TOP-RIGHT.png",
+      "local": "/assets/TOP-RIGHT-8cffee3cf4b3.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/BOTTOM-RIGHT.png",
+      "local": "/assets/BOTTOM-RIGHT-38c1b28f98fe.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-31.png",
+      "local": "/assets/Untitled-design-31-3bd59619a880.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/castle-albania.webp",
+      "local": "/assets/castle-albania-e3c079c18f28.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19.png",
+      "local": "/assets/Untitled-design-19-0a7d48ee8b81.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-10-1.png",
+      "local": "/assets/Untitled-design-10-1-1d96ee869990.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-13-1.png",
+      "local": "/assets/Untitled-design-13-1-41dd25806423.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-11-1.png",
+      "local": "/assets/Untitled-design-11-1-16c1b1289872.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/h3-trip-shape-1.png",
+      "local": "/assets/h3-trip-shape-1-acd74164fc58.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2025/08/chose-shape.png",
+      "local": "/assets/chose-shape-d372eb605c65.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-10.png",
+      "local": "/assets/Untitled-design-10-1e9b8a685c94.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/h3-chose-shape-2.png",
+      "local": "/assets/h3-chose-shape-2-8d036fb26db5.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2025/08/h2-test-avatar-01.png",
+      "local": "/assets/h2-test-avatar-01-973481e6fc74.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2025/08/h2-test-avatar-02.png",
+      "local": "/assets/h2-test-avatar-02-684e6d9532b1.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2025/08/h2-test-avatar-03.png",
+      "local": "/assets/h2-test-avatar-03-0756ffea547e.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/06/Untitled-design-1.png",
+      "local": "/assets/Untitled-design-1-0699989c43b3.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-12.png",
+      "local": "/assets/Untitled-design-12-2964fb9e8710.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_US.svg",
+      "local": "/assets/en_US-03610f671ef0.svg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/fr_FR.svg",
+      "local": "/assets/fr_FR-0e8903d0fc75.svg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-6-300x109.png",
+      "local": "/assets/Untitled-design-6-300x109-5c61d790ab27.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/h3-trip-shape-1-300x168.png",
+      "local": "/assets/h3-trip-shape-1-300x168-899be2ad53ae.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/h3-trip-shape-1-360x203.png",
+      "local": "/assets/h3-trip-shape-1-360x203-c8e7e16adc69.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/h3-chose-shape-2-172x300.png",
+      "local": "/assets/h3-chose-shape-2-172x300-284a3f415047.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/cropped-Untitled-design-17-1-270x270.png",
+      "local": "/assets/cropped-Untitled-design-17-1-270x270-90ac1e2768a1.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/breadcrumb.jpg",
+      "local": "/assets/breadcrumb-b25106684bbe.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/12/1.webp",
+      "local": "/assets/1-c721752c2960.webp",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19.png",
+      "local": "/assets/Untitled-design-19-c15373ed4b64.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3.png",
+      "local": "/assets/Untitled-design-3-1ae108091148.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+      "local": "/assets/swiper-min-e6a56759fdbe.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.4.3",
+      "local": "/assets/e-swiper-min-2b25e1f7aed7.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=4.4.3",
+      "local": "/assets/widget-image-carousel-min-e7a4610c0b96.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-6858.css?ver=1797376558",
+      "local": "/assets/post-6858-e3d164e40747.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/1-2.png",
+      "local": "/assets/1-2-3bc55960f165.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/2-2.png",
+      "local": "/assets/2-2-c3b939914d69.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/3-2.png",
+      "local": "/assets/3-2-c8d59deb03a7.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/4.png",
+      "local": "/assets/4-cc7335a84e5e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/5-1.png",
+      "local": "/assets/5-1-67092bbfbf99.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-441.css?ver=1797381139",
+      "local": "/assets/post-441-88a871ec069d.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/css/tourex-trips-tax.css?ver=7.1.5",
+      "local": "/assets/tourex-trips-tax-256c707f2054.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/ancient-ruins-600x810.jpg",
+      "local": "/assets/ancient-ruins-600x810-da3cc0b60dad.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-600x739.png",
+      "local": "/assets/Untitled-design-19-600x739-e0b75c3341ea.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-32-600x810.png",
+      "local": "/assets/Untitled-design-32-600x810-fecc8aa84708.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/city-sightseeing-600x810.jpg",
+      "local": "/assets/city-sightseeing-600x810-835f7373b9a6.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/fine-dining-600x810.jpg",
+      "local": "/assets/fine-dining-600x810-c3cb9da8fbb7.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-21-1-600x810.png",
+      "local": "/assets/Untitled-design-21-1-600x810-0d1abb01d294.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-16-1-600x810.png",
+      "local": "/assets/Untitled-design-16-1-600x810-48f534aadb50.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-30-600x810.png",
+      "local": "/assets/Untitled-design-30-600x810-ea6d25a32217.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-31-600x810.png",
+      "local": "/assets/Untitled-design-31-600x810-0c088ccf869f.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/custom-widget-image-box.min.css?ver=1797371080",
+      "local": "/assets/custom-widget-image-box-min-5d938cf4ced4.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/custom-widget-icon-box.min.css?ver=1797371080",
+      "local": "/assets/custom-widget-icon-box-min-5d14166bcda8.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-37.css?ver=1797399063",
+      "local": "/assets/post-37-2e2ece22a6fe.css",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2025/09/shape-2.png",
+      "local": "/assets/shape-2-fe5a49022029.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/290x195.png",
+      "local": "/assets/290x195-62a450985dc7.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/290x286.png",
+      "local": "/assets/290x286-b0c0c059a7ab.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-36.png",
+      "local": "/assets/Untitled-design-36-db23c79e3558.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-33.png",
+      "local": "/assets/Untitled-design-33-7d9a590b6b12.png",
+      "done": true
+    },
+    {
+      "url": "http://voyage-albanie.al/wp-content/uploads/2026/05/290x329.png",
+      "local": "/assets/290x329-e2def24faa2a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/h4-slider-logo-shape-2.png",
+      "local": "/assets/h4-slider-logo-shape-2-d33c4c858361.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/tourex-team-01.png",
+      "local": "/assets/tourex-team-01-a1717829adca.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/tourex-team-02.png",
+      "local": "/assets/tourex-team-02-c259c75b4440.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/tourex-team-05.png",
+      "local": "/assets/tourex-team-05-45f24d0bc09e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/inner-about-iconbox-shape.png",
+      "local": "/assets/inner-about-iconbox-shape-0f4ce741dec3.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/tourex-team-01-271x300.png",
+      "local": "/assets/tourex-team-01-271x300-1bcbc152149c.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/tourex-team-02-271x300.png",
+      "local": "/assets/tourex-team-02-271x300-9d936bd2a01f.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/tourex-team-05-268x300.png",
+      "local": "/assets/tourex-team-05-268x300-ebf5320a7155.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-6930.css?ver=1797392714",
+      "local": "/assets/post-6930-0ce595eeb684.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/luxury-private-transfers-.jpg",
+      "local": "/assets/luxury-private-transfers--1e0d5c1280fa.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-17-1-1024x682.png",
+      "local": "/assets/Untitled-design-17-1-1024x682-847117807335.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-18-1-1024x682.png",
+      "local": "/assets/Untitled-design-18-1-1024x682-6ff70e21e679.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-1-e1779366726349-600x810.png",
+      "local": "/assets/Untitled-design-19-1-e1779366726349-600x810-b8446c748ed4.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/luxury-private-transfers--300x225.jpg",
+      "local": "/assets/luxury-private-transfers--300x225-67545f7ce3d4.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/luxury-private-transfers--768x576.jpg",
+      "local": "/assets/luxury-private-transfers--768x576-3b776cea3fe3.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-17-1-300x200.png",
+      "local": "/assets/Untitled-design-17-1-300x200-3240aaca3d51.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-17-1-768x512.png",
+      "local": "/assets/Untitled-design-17-1-768x512-af824b9f6b1e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-17-1-1536x1024.png",
+      "local": "/assets/Untitled-design-17-1-1536x1024-e03dac2e9ad5.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-17-1.png",
+      "local": "/assets/Untitled-design-17-1-35042ee15b4a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-18-1-300x200.png",
+      "local": "/assets/Untitled-design-18-1-300x200-5a200461f038.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-18-1-768x512.png",
+      "local": "/assets/Untitled-design-18-1-768x512-c97fca7fdd0c.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-18-1-1536x1024.png",
+      "local": "/assets/Untitled-design-18-1-1536x1024-fa3e5694dcac.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-18-1.png",
+      "local": "/assets/Untitled-design-18-1-310894993284.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-6923.css?ver=1797399078",
+      "local": "/assets/post-6923-909bbfebe1a7.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-34.png",
+      "local": "/assets/Untitled-design-34-4386309d9409.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/8.png",
+      "local": "/assets/8-6052084a94f1.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/11.png",
+      "local": "/assets/11-6eb78c50ecea.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/10.png",
+      "local": "/assets/10-c8f9eda9e347.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-21-at-13.04.35-1-600x810.jpeg",
+      "local": "/assets/WhatsApp-Image-2026-05-21-at-13-04-35-1-600x810-77358e23c9f7.jpeg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-21-at-13.04.35-2-600x810.jpeg",
+      "local": "/assets/WhatsApp-Image-2026-05-21-at-13-04-35-2-600x810-75394d2dd718.jpeg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/PHOTO-2025-07-09-12-31-34-600x810.jpg",
+      "local": "/assets/PHOTO-2025-07-09-12-31-34-600x810-22f484ae5d84.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/PHOTO-2025-07-09-12-31-34-2-600x810.jpg",
+      "local": "/assets/PHOTO-2025-07-09-12-31-34-2-600x810-55541e504d83.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/PHOTO-2025-07-09-12-31-31-600x810.jpg",
+      "local": "/assets/PHOTO-2025-07-09-12-31-31-600x810-2a1813b5e561.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/PHOTO-2025-07-09-12-30-20-2-600x810.jpg",
+      "local": "/assets/PHOTO-2025-07-09-12-30-20-2-600x810-e044d3f1d865.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-and-enjoy-the-beauty-of-the--600x719.jpg",
+      "local": "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-9fd0a0c27fe6.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-and-enjoy-the-beauty-of-the-10-600x719.jpg",
+      "local": "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-793f1fca4b36.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-and-enjoy-the-beauty-of-the-11-600x719.jpg",
+      "local": "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-404e84f82b68.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-and-enjoy-the-beauty-of-the-12-600x719.jpg",
+      "local": "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-d83a264a4fbe.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-and-enjoy-the-beauty-of-the-13-600x719.jpg",
+      "local": "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-941e46f313e0.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-and-enjoy-the-beauty-of-the-14-600x719.jpg",
+      "local": "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-667d59959ca7.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-and-enjoy-the-beauty-of-the-15-600x719.jpg",
+      "local": "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-f2cab6646142.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-29-at-13.14.11-4-600x810.jpeg",
+      "local": "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-4-600x810-8400fcd25554.jpeg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-29-at-13.14.11-6-600x810.jpeg",
+      "local": "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-6-600x810-831584e3004f.jpeg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-29-at-13.14.11-7-600x810.jpeg",
+      "local": "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-7-600x810-9b9c716941d9.jpeg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-29-at-13.14.11-600x810.jpeg",
+      "local": "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-600x810-6bdf46b00a9d.jpeg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+      "local": "/assets/style-min-fac93832c93f.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/dist/public/account-auth.css?ver=1797370687",
+      "local": "/assets/account-auth-498e013266f2.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-25-600x810.png",
+      "local": "/assets/Untitled-design-25-600x810-e959dd1555a9.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-28-600x810.png",
+      "local": "/assets/Untitled-design-28-600x810-3e2aaa672cce.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/3-1-600x810.png",
+      "local": "/assets/3-1-600x810-8f0621f6e4c4.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27-600x810.png",
+      "local": "/assets/Untitled-design-27-600x810-e289da42ae5a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-37-600x810.png",
+      "local": "/assets/Untitled-design-37-600x810-c0de356ab989.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/2-1-600x810.png",
+      "local": "/assets/2-1-600x810-574b4284825e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-8-1-600x810.png",
+      "local": "/assets/Untitled-design-8-1-600x810-f7df59fded6e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-7-1-600x810.png",
+      "local": "/assets/Untitled-design-7-1-600x810-7c95a5e7bf71.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-23-600x810.png",
+      "local": "/assets/Untitled-design-23-600x810-c1778533e823.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-9-1-600x810.png",
+      "local": "/assets/Untitled-design-9-1-600x810-5f47e9a9cc3e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-22-600x810.png",
+      "local": "/assets/Untitled-design-22-600x810-4abf77c7f460.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-6-1-600x810.png",
+      "local": "/assets/Untitled-design-6-1-600x810-f5f239c8e11c.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-24-600x810.png",
+      "local": "/assets/Untitled-design-24-600x810-4dcea2ae81df.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-26-600x810.png",
+      "local": "/assets/Untitled-design-26-600x810-3eb3455a86c0.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/elementor/assets/css/widget-google_maps.min.css?ver=4.4.3",
+      "local": "/assets/widget-google_maps-min-0daf823dd559.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/elementor/css/post-65.css?ver=1797383045",
+      "local": "/assets/post-65-6c37d5dfde27.css",
+      "done": true
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css",
+      "local": "/assets/flatpickr-min-ad829f89a49c.css",
+      "done": true
+    },
+    {
+      "url": "https://maps.google.com/maps?q=St.%20Him%20Kolli%2C%20Myslym%20Shyr&t=m&z=10&output=embed&iwloc=near",
+      "local": "/assets/maps-84d362f1b3a2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/assets/lib/flatpickr-4.6.9/fpickr.css?ver=4.6.9",
+      "local": "/assets/fpickr-669ff58b12e1.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/dist/public/single-trip.css?ver=1797370687",
+      "local": "/assets/single-trip-29c5e9c2e599.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/dist/public/components/style-trip-booking-modal.css?ver=1797370687",
+      "local": "/assets/style-trip-booking-modal-c04e6e74ed7c.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/assets/lib/fancybox/jquery.fancybox.min.css?ver=3.5.7",
+      "local": "/assets/jquery-fancybox-min-99236086ca6e.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-31-300x200.png",
+      "local": "/assets/Untitled-design-31-300x200-fa0c28f620be.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-31-1024x682.png",
+      "local": "/assets/Untitled-design-31-1024x682-c1de09c27c9c.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-31-768x512.png",
+      "local": "/assets/Untitled-design-31-768x512-c062eb9ffb17.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-31-1536x1024.png",
+      "local": "/assets/Untitled-design-31-1536x1024-3a30252c1a21.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/dist/public/trip-archive.css?ver=1797370687",
+      "local": "/assets/trip-archive-21091c2e4da1.css",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-374x226.webp",
+      "local": "/assets/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-374x-28166a30b42c.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-15-1-374x226.png",
+      "local": "/assets/Untitled-design-15-1-374x226-de088025bdd5.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-13-1-374x226.png",
+      "local": "/assets/Untitled-design-13-1-374x226-76e3fa257cdc.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-11-1-374x226.png",
+      "local": "/assets/Untitled-design-11-1-374x226-6bd8444fa8a6.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-10-1-374x226.png",
+      "local": "/assets/Untitled-design-10-1-374x226-2a89b6f1ea6e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-5-1-374x226.png",
+      "local": "/assets/Untitled-design-5-1-374x226-c70ef93debbc.png",
+      "done": true
+    },
+    {
+      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15666.833798816799!2d19.8030113!3d40.05667645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x135b251e9ad908d3%3A0xa6a797d425c7c707!2sPorto%20Palermo%20Beach!5e1!3m2!1sen!2s!4v1779114162080!5m2!1sen!2s",
+      "local": "/assets/embed-eaf7e53a3e48",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-4-1-374x226.png",
+      "local": "/assets/Untitled-design-4-1-374x226-2b37203b71a9.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3-1-374x226.png",
+      "local": "/assets/Untitled-design-3-1-374x226-82de1f3c3f35.png",
+      "done": true
+    },
+    {
+      "url": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7815.020264510057!2d19.473122!3d40.216452!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1344d5d7d9bfcc21%3A0x6326cd615b05e51!2sGrama%20Bay!5e1!3m2!1sen!2sus!4v1779113350934!5m2!1sen!2sus",
+      "local": "/assets/embed-d04ad3ad600f",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2-1-374x226.png",
+      "local": "/assets/Untitled-design-2-1-374x226-e9a638be2e92.png",
+      "done": true
+    },
+    {
+      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d860.5752748796185!2d19.650372950641273!3d40.1291283792481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x135b2d54b790f863%3A0x5554e5aa6cc8cfcb!2sPirate%20Cave!5e1!3m2!1sen!2s!4v1779110893448!5m2!1sen!2s",
+      "local": "/assets/embed-5b41ba66609e",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-31-374x226.png",
+      "local": "/assets/Untitled-design-31-374x226-0a20b8d28dec.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-13-1-300x200.png",
+      "local": "/assets/Untitled-design-13-1-300x200-0468019cd706.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-13-1-1024x682.png",
+      "local": "/assets/Untitled-design-13-1-1024x682-cd783c3900d6.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-13-1-768x512.png",
+      "local": "/assets/Untitled-design-13-1-768x512-f03df82ba2c4.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-13-1-1536x1024.png",
+      "local": "/assets/Untitled-design-13-1-1536x1024-15e70a086efb.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/castle-albania-300x225.webp",
+      "local": "/assets/castle-albania-300x225-3094c199a7b2.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/castle-albania-1024x768.webp",
+      "local": "/assets/castle-albania-1024x768-dd66764970c3.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/castle-albania-768x576.webp",
+      "local": "/assets/castle-albania-768x576-da11edb656ed.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/castle-albania-1536x1152.webp",
+      "local": "/assets/castle-albania-1536x1152-cf816ee3b700.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/castle-albania-16x12.webp",
+      "local": "/assets/castle-albania-16x12-0bb1b70656aa.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-10-1-300x200.png",
+      "local": "/assets/Untitled-design-10-1-300x200-9457c43cef8a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-10-1-1024x682.png",
+      "local": "/assets/Untitled-design-10-1-1024x682-f3bc38bf9fca.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-10-1-768x512.png",
+      "local": "/assets/Untitled-design-10-1-768x512-a94bcfd39856.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-10-1-1536x1024.png",
+      "local": "/assets/Untitled-design-10-1-1536x1024-f2a9b9cc8018.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-15-1-990x490.png",
+      "local": "/assets/Untitled-design-15-1-990x490-800aa73ab32f.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-38-990x490.png",
+      "local": "/assets/Untitled-design-38-990x490-24984a982e54.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2-1-990x490.png",
+      "local": "/assets/Untitled-design-2-1-990x490-04c8fb2fdb5e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-11-1-300x200.png",
+      "local": "/assets/Untitled-design-11-1-300x200-748d9a937469.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-11-1-1024x682.png",
+      "local": "/assets/Untitled-design-11-1-1024x682-b389616ccf28.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-11-1-768x512.png",
+      "local": "/assets/Untitled-design-11-1-768x512-00d43bd7c0e8.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-11-1-1536x1024.png",
+      "local": "/assets/Untitled-design-11-1-1536x1024-f7597b2dd7e1.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3-1-990x490.png",
+      "local": "/assets/Untitled-design-3-1-990x490-00acdc5dc705.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-300x115.png",
+      "local": "/assets/Untitled-design-19-300x115-eac6911d3365.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-1024x394.png",
+      "local": "/assets/Untitled-design-19-1024x394-eb29eee39c95.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-768x296.png",
+      "local": "/assets/Untitled-design-19-768x296-576698e51d43.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-1536x591.png",
+      "local": "/assets/Untitled-design-19-1536x591-4e0585b8cec7.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/1.png",
+      "local": "/assets/1-72a6d6a0b81c.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/2.png",
+      "local": "/assets/2-3525d10e1f8a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/3.png",
+      "local": "/assets/3-bb542b0164e0.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/4.png",
+      "local": "/assets/4-70be24e32fb9.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/castle-albania-500x500.webp",
+      "local": "/assets/castle-albania-500x500-2b6010d97306.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-38-374x226.png",
+      "local": "/assets/Untitled-design-38-374x226-00649e59967f.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-374x226.png",
+      "local": "/assets/Untitled-design-19-374x226-148d89bbcf52.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-21-1-374x226.png",
+      "local": "/assets/Untitled-design-21-1-374x226-ff39c0061639.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27-374x226.png",
+      "local": "/assets/Untitled-design-27-374x226-900c4c7cfdce.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/5.png",
+      "local": "/assets/5-ffd6cf0dc024.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/6.png",
+      "local": "/assets/6-6c501ed24473.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/7.png",
+      "local": "/assets/7-deb46deecb33.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/fine-dining-374x226.jpg",
+      "local": "/assets/fine-dining-374x226-0f3fc2a878d5.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-29-374x226.png",
+      "local": "/assets/Untitled-design-29-374x226-aacdc4a4acd4.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises.webp",
+      "local": "/assets/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-65370677c893.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-300x161.webp",
+      "local": "/assets/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-300x-9b9554934ccb.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-1024x548.webp",
+      "local": "/assets/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-1024-4b5c0db7fb47.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-768x411.webp",
+      "local": "/assets/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-768x-c9f8a2be51b0.webp",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3-1.png",
+      "local": "/assets/Untitled-design-3-1-2eb629df676f.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-4-1-990x490.png",
+      "local": "/assets/Untitled-design-4-1-990x490-a113c48d4a8e.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-11-1-990x490.png",
+      "local": "/assets/Untitled-design-11-1-990x490-507354eedd9a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3-1-300x165.png",
+      "local": "/assets/Untitled-design-3-1-300x165-9f251b753391.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3-1-1024x563.png",
+      "local": "/assets/Untitled-design-3-1-1024x563-37a286081ee6.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3-1-768x422.png",
+      "local": "/assets/Untitled-design-3-1-768x422-8a3d8fba3f8b.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-3-1-1536x845.png",
+      "local": "/assets/Untitled-design-3-1-1536x845-7a02ef3fa489.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2-1.png",
+      "local": "/assets/Untitled-design-2-1-940170629a48.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-5-1-990x490.png",
+      "local": "/assets/Untitled-design-5-1-990x490-b45a38966d55.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2-1-300x165.png",
+      "local": "/assets/Untitled-design-2-1-300x165-4f468559667f.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2-1-1024x563.png",
+      "local": "/assets/Untitled-design-2-1-1024x563-25958869bbd7.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2-1-768x422.png",
+      "local": "/assets/Untitled-design-2-1-768x422-87dd8c01a285.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-2-1-1536x845.png",
+      "local": "/assets/Untitled-design-2-1-1536x845-7eb12f2e37a5.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-15-1.png",
+      "local": "/assets/Untitled-design-15-1-d70d69853b07.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-15-1-300x200.png",
+      "local": "/assets/Untitled-design-15-1-300x200-f9006b245cd8.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-15-1-1024x682.png",
+      "local": "/assets/Untitled-design-15-1-1024x682-358e785f7a9d.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-15-1-768x512.png",
+      "local": "/assets/Untitled-design-15-1-768x512-1d42132794ce.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-15-1-1536x1024.png",
+      "local": "/assets/Untitled-design-15-1-1536x1024-deb63f972441.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-4-1.png",
+      "local": "/assets/Untitled-design-4-1-23a1e18a7981.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-4-1-300x165.png",
+      "local": "/assets/Untitled-design-4-1-300x165-b7227a1c5778.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-4-1-1024x563.png",
+      "local": "/assets/Untitled-design-4-1-1024x563-47f0b84c1d69.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-4-1-768x422.png",
+      "local": "/assets/Untitled-design-4-1-768x422-0ffb99bc7742.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-4-1-1536x845.png",
+      "local": "/assets/Untitled-design-4-1-1536x845-5fa0477483e7.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-5-1.png",
+      "local": "/assets/Untitled-design-5-1-4495c6a89863.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-5-1-300x165.png",
+      "local": "/assets/Untitled-design-5-1-300x165-76ccde15da4a.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-5-1-1024x563.png",
+      "local": "/assets/Untitled-design-5-1-1024x563-b1a2db3112c6.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-5-1-768x422.png",
+      "local": "/assets/Untitled-design-5-1-768x422-e6ab64ce67cc.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-5-1-1536x845.png",
+      "local": "/assets/Untitled-design-5-1-1536x845-3a0bacd7950b.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-38.png",
+      "local": "/assets/Untitled-design-38-dd44e6adcbcc.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-38-300x225.png",
+      "local": "/assets/Untitled-design-38-300x225-5e27c2e89c98.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-38-1024x768.png",
+      "local": "/assets/Untitled-design-38-1024x768-c394d7dd1a12.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-38-768x576.png",
+      "local": "/assets/Untitled-design-38-768x576-bddd42678643.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-38-1536x1152.png",
+      "local": "/assets/Untitled-design-38-1536x1152-fcf466c4be6d.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27-990x490.png",
+      "local": "/assets/Untitled-design-27-990x490-2fd56dc276fc.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-19-990x490.png",
+      "local": "/assets/Untitled-design-19-990x490-cfe28c38a145.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-21-1.png",
+      "local": "/assets/Untitled-design-21-1-fd7124e72aa5.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-21-1-300x200.png",
+      "local": "/assets/Untitled-design-21-1-300x200-e701bec3a5ea.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-21-1-1024x682.png",
+      "local": "/assets/Untitled-design-21-1-1024x682-9ccf62b03585.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-21-1-768x512.png",
+      "local": "/assets/Untitled-design-21-1-768x512-08ea896b31ef.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-21-1-1536x1024.png",
+      "local": "/assets/Untitled-design-21-1-1536x1024-c8547d2938de.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27.png",
+      "local": "/assets/Untitled-design-27-6968b6ee39f0.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27-300x200.png",
+      "local": "/assets/Untitled-design-27-300x200-6a12b122dc26.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27-1024x682.png",
+      "local": "/assets/Untitled-design-27-1024x682-59c1d2426e9d.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27-768x512.png",
+      "local": "/assets/Untitled-design-27-768x512-fd8b1feb60fd.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-27-1536x1024.png",
+      "local": "/assets/Untitled-design-27-1536x1024-d2dba9ce5e69.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/fine-dining.jpg",
+      "local": "/assets/fine-dining-ea4ff3333a39.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/fine-dining-300x200.jpg",
+      "local": "/assets/fine-dining-300x200-d64faffd2938.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/fine-dining-1024x682.jpg",
+      "local": "/assets/fine-dining-1024x682-fee6780469bf.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/fine-dining-768x512.jpg",
+      "local": "/assets/fine-dining-768x512-10e734936780.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/09/fine-dining-1536x1024.jpg",
+      "local": "/assets/fine-dining-1536x1024-9796554249d3.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-29.png",
+      "local": "/assets/Untitled-design-29-48c6544a27bb.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-29-300x200.png",
+      "local": "/assets/Untitled-design-29-300x200-0709f17f82e7.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-29-1024x682.png",
+      "local": "/assets/Untitled-design-29-1024x682-121702cd4b6c.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-29-768x512.png",
+      "local": "/assets/Untitled-design-29-768x512-f4de933228d6.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2026/05/Untitled-design-29-1536x1024.png",
+      "local": "/assets/Untitled-design-29-1536x1024-42eb6012bc20.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/wp-travel-engine/assets/lib/owl-carousel-2.3.4/owl.video.play.png",
+      "local": "/assets/owl-video-play-08caca90dbdc.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/chaty/dist/images/whatsapp.png",
+      "local": "/assets/whatsapp-7d5475d943c1.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/chaty/dist/images/whatsapp-welcome-popup.png",
+      "local": "/assets/whatsapp-welcome-popup-87ed4327d8bd.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/chaty/dist/images/header-top.png",
+      "local": "/assets/header-top-206084a0b9e9.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/chaty/dist/images/header-bottom.png",
+      "local": "/assets/header-bottom-1a33f7d1a0d6.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/assets/tourexicon.eot?tiuesu",
+      "local": "/assets/tourexicon-ce89aad27045.eot",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/assets/tourexicon.eot?tiuesu#iefix",
+      "local": "/assets/tourexicon-ce0bf7a82a35.eot",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/assets/tourexicon.ttf?tiuesu",
+      "local": "/assets/tourexicon-0a4ba35a9e7b.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/assets/tourexicon.woff?tiuesu",
+      "local": "/assets/tourexicon-6dcd63aa1222.woff",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-widgets/dist/assets/tourexicon.svg?tiuesu#tourexicon",
+      "local": "/assets/tourexicon-041db76c172d.svg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/h3-video-thumb.jpg",
+      "local": "/assets/h3-video-thumb-ca48244afae9.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/h3-image-section-banner.png",
+      "local": "/assets/h3-image-section-banner-ee1aae7fc2d5.png",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-brands-400.woff2",
+      "local": "/assets/fa-brands-400-017ac8c7be01.woff2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-brands-400.ttf",
+      "local": "/assets/fa-brands-400-a081c892d423.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-duotone-900.woff2",
+      "local": "/assets/fa-duotone-900-b399fe884dff.woff2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-duotone-900.ttf",
+      "local": "/assets/fa-duotone-900-2f1ee2f356a9.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-light-300.woff2",
+      "local": "/assets/fa-light-300-b1f02d51ac3f.woff2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-light-300.ttf",
+      "local": "/assets/fa-light-300-ce7cca62493c.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-regular-400.woff2",
+      "local": "/assets/fa-regular-400-7ee50b6ace46.woff2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-regular-400.ttf",
+      "local": "/assets/fa-regular-400-6e271978b4f0.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-solid-900.woff2",
+      "local": "/assets/fa-solid-900-be4d051ba2ed.woff2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-solid-900.ttf",
+      "local": "/assets/fa-solid-900-d1afd95c9b3c.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-thin-100.woff2",
+      "local": "/assets/fa-thin-100-851d0ac2b01f.woff2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-thin-100.ttf",
+      "local": "/assets/fa-thin-100-ec0384d0ac90.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-v4compatibility.woff2",
+      "local": "/assets/fa-v4compatibility-a0f4b491e3e3.woff2",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-v4compatibility.ttf",
+      "local": "/assets/fa-v4compatibility-e9149eddf402.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4W61O4i0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4W61O4i0Fg-e346ebc1e501.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4i0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4i0Fg-44bcaef761bb.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1O4i0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1O4i0Fg-079682bb9467.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yO4i0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yO4i0Fg-16c952663196.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyO4i0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyO4i0Fg-e5944c05d938.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyO4i0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyO4i0Fg-a626f753e2bf.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLDz8Z1JlEA-1e4f7badc829.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnedw.ttf",
+      "local": "/assets/pxiEyp8kv8JHgFVrJJnedw-87878e437069.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLGT9Z1JlEA-58f0be7d5f69.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLEj6Z1JlEA-2ede32600570.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLCz7Z1JlEA-b6181e68eb53.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1JlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLDD4Z1JlEA-3088874f57ea.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHRuAj-lg-def8cea2b3d1.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHQuAj-lg-5da69473dd9a.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLt_QuAj-lg-a44854ad440b.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLoHQuAj-lg-57840d188d07.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLrPQuAj-lg-3c93c68b7b19.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLl_XuAj-lg-8b5dd3c6f579.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLmbXuAj-lg-a94867f6c4f0.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLgHXuAj-lg-d8b35333e951.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAj-lg.ttf",
+      "local": "/assets/KFOKCnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmOClHrs6ljXfMMLijXuAj-lg-1d93757d4ae5.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbFmUiA8-fa6d7d8703e6.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbVmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEbVmUiA8-8ebef1be9847.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuaabVmUiA8-212ed85bd6e1.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8-98b910f0208e.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8-3001ffbd8d2d.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaalmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaalmUiA8-c44a41dc0c1c.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjalmUiA8-a0ab9869bed1.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEalmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZEalmUiA8-5b3d973cf497.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmUiA8.ttf",
+      "local": "/assets/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuZtalmUiA8-c961e282dd6d.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojIWmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojIWmb2Rm-0e814212f41c.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDISmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDISmb2Rm-59f804a0f619.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjo0oSmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjo0oSmb2Rm-712df8cd0373.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjojISmb2Rm-a9a89d88d784.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjovoSmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjovoSmb2Rm-eeb3191b4fa4.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoUoOmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoUoOmb2Rm-9d4439110788.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4Omb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoa4Omb2Rm-33da2dd2cc8a.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDIOmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoDIOmb2Rm-ae5fe26220b3.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/robotoslab/v36/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoJYOmb2Rm.ttf",
+      "local": "/assets/BngbUXZYTXPIvIBgJJSb6s3BzlRRfKOFbvjoJYOmb2Rm-430bc50ffe91.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiAyp8kv8JHgFVrJJLmE0tCMPc.ttf",
+      "local": "/assets/pxiAyp8kv8JHgFVrJJLmE0tCMPc-71de37925e5d.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmv1pVF9eL.ttf",
+      "local": "/assets/pxiDyp8kv8JHgFVrJJLmv1pVF9eL-4aae4b279c68.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm21lVF9eL.ttf",
+      "local": "/assets/pxiDyp8kv8JHgFVrJJLm21lVF9eL-62b22f56c2a7.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrJJLucHtF.ttf",
+      "local": "/assets/pxiGyp8kv8JHgFVrJJLucHtF-c2b6da15802b.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmg1hVF9eL.ttf",
+      "local": "/assets/pxiDyp8kv8JHgFVrJJLmg1hVF9eL-f4a89bfa07e5.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmr19VF9eL.ttf",
+      "local": "/assets/pxiDyp8kv8JHgFVrJJLmr19VF9eL-e9e841934757.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmy15VF9eL.ttf",
+      "local": "/assets/pxiDyp8kv8JHgFVrJJLmy15VF9eL-988d8744c89e.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm111VF9eL.ttf",
+      "local": "/assets/pxiDyp8kv8JHgFVrJJLm111VF9eL-c9f1425b4fb3.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm81xVF9eL.ttf",
+      "local": "/assets/pxiDyp8kv8JHgFVrJJLm81xVF9eL-ad751cc79f17.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrLPTucHtF.ttf",
+      "local": "/assets/pxiGyp8kv8JHgFVrLPTucHtF-cb8b9b2e1157.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLFj_Z1xlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLFj_Z1xlEA-9663fcad2359.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLDz8Z1xlEA-dcdc4b8de159.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfedw.ttf",
+      "local": "/assets/pxiEyp8kv8JHgFVrJJfedw-9956463e7000.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLGT9Z1xlEA-6fb22200fc57.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLEj6Z1xlEA-1c1b27cc981c.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLCz7Z1xlEA-8bb0f6e68e71.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLDD4Z1xlEA-9c2adccb671c.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5Z1xlEA.ttf",
+      "local": "/assets/pxiByp8kv8JHgFVrLBT5Z1xlEA-9662b397e1de.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC0O4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC0O4a0Fg-1f050b5640af.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bC1O4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bC1O4a0Fg-93f5ccbf8046.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4W61O4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4W61O4a0Fg-89ab0ba39cad.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4a0Fg-a65112af42ef.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1O4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1O4a0Fg-fc7b7d8d532f.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yO4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yO4a0Fg-6fcdd5f33b5b.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyO4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyO4a0Fg-9fc6f304b16c.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyO4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyO4a0Fg-e8196f20baa1.ttf",
+      "done": true
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4ZmyO4a0Fg.ttf",
+      "local": "/assets/QGYyz_MVcBeNP4NjuGObqx1XmO1I4ZmyO4a0Fg-5729fe5d88fe.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/assets/fonts/Segoe-Print-Font.ttf",
+      "local": "/assets/Segoe-Print-Font-54616b1cacf2.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/assets/fonts/Chillax-Semibold.ttf",
+      "local": "/assets/Chillax-Semibold-3ca37fd5e3b5.ttf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/assets/fonts/Quentin.otf",
+      "local": "/assets/Quentin-a4f40b8413f4.otf",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/plugins/tourex-core/assets/fonts/RAGE_1.TTF",
+      "local": "/assets/RAGE_1-837a89e62c5f.TTF",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/footer-bg-01.jpg",
+      "local": "/assets/footer-bg-01-2dce4ce39c72.jpg",
+      "done": true
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/uploads/2025/08/h6-banner-4.png",
+      "local": "/assets/h6-banner-4-43ae60d887a6.png",
+      "done": true
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-duotone-900.woff2",
+      "local": "/assets/fa-duotone-900-b399fe884dff.woff2",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-duotone-900.ttf",
+      "local": "/assets/fa-duotone-900-2f1ee2f356a9.ttf",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-thin-100.ttf",
+      "local": "/assets/fa-thin-100-ec0384d0ac90.ttf",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-thin-100.woff2",
+      "local": "/assets/fa-thin-100-851d0ac2b01f.woff2",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-v4compatibility.ttf",
+      "local": "/assets/fa-v4compatibility-e9149eddf402.ttf",
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://voyage-albanie.al/wp-content/themes/tourex/assets/fonts/fa-v4compatibility.woff2",
+      "local": "/assets/fa-v4compatibility-a0f4b491e3e3.woff2",
+      "error": "HTTP 404"
+    }
+  ]
+}
