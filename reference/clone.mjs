@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const origin='https://voyage-albanie.al';
+const refresh=process.argv.includes('--refresh');
 const assets=new Map(), pages=new Map([['/',null]]), failures=[];
 const decode=s=>s.replaceAll('&amp;','&').replaceAll('&#038;','&');
 await mkdir(path.join(root,'assets'),{recursive:true});
@@ -47,11 +48,12 @@ while([...pages.values()].some(v=>v===null)){
   await Promise.all([...pages].filter(([,v])=>v===null).slice(0,5).map(async([p])=>{
     const cache=path.join(root,'reference/pages',createHash('sha256').update(p).digest('hex').slice(0,10)+'.html');
     try{
-      let html;try{html=await readFile(p==='/'?path.join(root,'reference/home.html'):cache,'utf8');}catch{html=await(await source(origin+p)).text();}
+      let html;if(refresh){html=await(await source(origin+p)).text();}else{try{html=await readFile(p==='/'?path.join(root,'reference/home.html'):cache,'utf8');}catch{html=await(await source(origin+p)).text();}}
       for(const m of html.matchAll(/<a\b[^>]*href=['"]([^'"]+)['"]/gi)){const linked=internal(m[1],origin+p);if(linked&&!pages.has(linked)&&pages.size<300)pages.set(linked,null);}
       const file=p==='/'?'index.html':p.replace(/^\//,'').replace(/\/$/,'')+'/index.html';
       await mkdir(path.dirname(path.join(root,file)),{recursive:true});
       await writeFile(path.join(root,file),transform(html,p));await writeFile(cache,html);
+      if(p==='/')await writeFile(path.join(root,'reference/home.html'),html);
       pages.set(p,{file,title:html.match(/<title>(.*?)<\/title>/)?.[1]||'Voyage Albanie'});
     }catch(e){pages.set(p,{error:e.message});failures.push({page:p,error:e.message});}
   }));
@@ -59,7 +61,7 @@ while([...pages.values()].some(v=>v===null)){
 }
 while([...assets.values()].some(a=>!a.done)){
   const batch=[...assets.values()].filter(a=>!a.done).slice(0,12);
-  await Promise.all(batch.map(async a=>{a.done=true;try{try{await stat(path.join(root,a.local));return;}catch{}const r=await source(a.url);let data=Buffer.from(await r.arrayBuffer());if((r.headers.get('content-type')||'').includes('text/css')||a.local.endsWith('.css'))data=Buffer.from(css(data.toString(),a.url));await writeFile(path.join(root,a.local),data);}catch(e){failures.push({url:a.url,local:a.local,error:e.message});}}));
+  await Promise.all(batch.map(async a=>{a.done=true;try{if(!refresh){try{await stat(path.join(root,a.local));return;}catch{}}const r=await source(a.url);let data=Buffer.from(await r.arrayBuffer());if((r.headers.get('content-type')||'').includes('text/css')||a.local.endsWith('.css'))data=Buffer.from(css(data.toString(),a.url));await writeFile(path.join(root,a.local),data);}catch(e){failures.push({url:a.url,local:a.local,error:e.message});}}));
   console.log(`Assets ${[...assets.values()].filter(a=>a.done).length}/${assets.size}`);
 }
 await writeFile(path.join(root,'reference/pages.json'),JSON.stringify(Object.fromEntries(pages),null,2));

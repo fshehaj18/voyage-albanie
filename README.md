@@ -1,6 +1,6 @@
 # Voyage Albanie — local copy
 
-A local reproduction of [voyage-albanie.al](https://voyage-albanie.al/), captured on December 18, 2026. Includes 115 public pages: home, about, services, contact, destinations, activities, tour details, archive pages and the site's French routes. Original public markup, images, logos, fonts and theme styles are stored in this folder.
+A local reproduction of [voyage-albanie.al](https://voyage-albanie.al/), refreshed on December 22, 2026. Includes 115 public pages: home, about, services, contact, destinations, activities, tour details, archive pages and the site's French routes. Original public markup, images, logos, fonts and theme styles are stored in this folder.
 
 Requires Node.js 18.18 or newer. Running the site requires no dependency installation.
 
@@ -25,6 +25,8 @@ Files:
 - `server.mjs`: static hosting, search, taxonomy index and local submissions.
 - `reference/`: original source captures, page/asset inventories, screenshots and verification scripts. Reference and submission files are not publicly served.
 
+Run `npm run refresh` to recapture the live pages and download fresh copies of assets, including files whose URLs have not changed. Without `--refresh`, `node reference/clone.mjs` reuses local captures and downloads. Review the resulting Git diff and `reference/assets.json` for capture failures before using an update.
+
 Run `npm run check` for JavaScript syntax checks and `npm run audit:pages` to audit all internal page links. For browser verification, install the pinned development dependency and Chromium:
 
 ```sh
@@ -34,7 +36,7 @@ npx playwright install chromium
 
 With the server running on port 4175, run `npm run test:browser`. Synthetic submissions are removed after verification. No API keys or environment file are needed.
 
-The desktop and mobile homepages were compared with the original after scrolling through lazy content. At 1440 × 1000, both page heights are 5885 pixels; at 390 × 844, both are 7651 pixels with no horizontal overflow. Screenshots and measurements are in `reference/comparison.json` and the accompanying PNGs.
+The original December 18 desktop and mobile captures were compared after scrolling through lazy content. At 1440 × 1000, both page heights were 5885 pixels; at 390 × 844, both were 7651 pixels with no horizontal overflow. Regenerate screenshots and measurements for the current capture with `node reference/compare.mjs`; output is in `reference/comparison.json` and the accompanying PNGs.
 
 The navbar was additionally compared at widths of 1440, 1280, 1024, 768 and 390 pixels. Logo, navigation, buttons, spacing and font measurements match the original. The mobile menu uses the original active-link styling and animated plus/minus toggle, including its expanded submenu layout. Comparison captures and measurements are in `reference/header/`; rerun them with `node reference/header-compare.mjs`.
 

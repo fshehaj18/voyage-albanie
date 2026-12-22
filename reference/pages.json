@@ -115,21 +115,13 @@
     "file": "fr/yacht-jetski-kayak/index.html",
     "title": "Boat Tours | Yachts | Jet Ski | Kayak &#8211; Voyage Albanie"
   },
-  "/fr/hotels-apartments-villas/": {
-    "file": "fr/hotels-apartments-villas/index.html",
-    "title": "Hotels | Apartments | Villas &#8211; Voyage Albanie"
-  },
   "/fr/car-rental-taxi-airport-transfer/": {
     "file": "fr/car-rental-taxi-airport-transfer/index.html",
     "title": "Car Rental | Taxi | Airport Transfer &#8211; Voyage Albanie"
   },
-  "/fr/contact/": {
-    "file": "fr/contact/index.html",
-    "title": "Contact &#8211; Voyage Albanie"
-  },
-  "/fr/my-account/": {
-    "file": "fr/my-account/index.html",
-    "title": "My Account &#8211; Voyage Albanie"
+  "/fr/hotels-apartments-villas/": {
+    "file": "fr/hotels-apartments-villas/index.html",
+    "title": "Hotels | Apartments | Villas &#8211; Voyage Albanie"
   },
   "/destinations/berat/": {
     "file": "destinations/berat/index.html",
@@ -195,6 +187,10 @@
     "file": "fr/destination/index.html",
     "title": "Destination &#8211; Voyage Albanie"
   },
+  "/fr/my-account/": {
+    "file": "fr/my-account/index.html",
+    "title": "My Account &#8211; Voyage Albanie"
+  },
   "/trip/sunset-trip-private-tour/": {
     "file": "trip/sunset-trip-private-tour/index.html",
     "title": "Sunset Trip – Private Tour &#8211; Voyage Albanie"
@@ -231,17 +227,9 @@
     "file": "fr/trip/nightlife-in-albania/index.html",
     "title": "Nightlife in Albania &#8211; Voyage Albanie"
   },
-  "/fr/trip/castle-visit-in-albania/": {
-    "file": "fr/trip/castle-visit-in-albania/index.html",
-    "title": "Castle Visit in Albania &#8211; Voyage Albanie"
-  },
-  "/trip/kayaking-in-albania/": {
-    "file": "trip/kayaking-in-albania/index.html",
-    "title": "Kayaking in Albania &#8211; Voyage Albanie"
-  },
-  "/fr/trip/boat-tours/": {
-    "file": "fr/trip/boat-tours/index.html",
-    "title": "Boat Tours in Albania &#8211; Voyage Albanie"
+  "/fr/contact/": {
+    "file": "fr/contact/index.html",
+    "title": "Contact &#8211; Voyage Albanie"
   },
   "/fr/trip/family-package/": {
     "file": "fr/trip/family-package/index.html",
@@ -251,13 +239,25 @@
     "file": "fr/trip/friends-package/index.html",
     "title": "Friends Package &#8211; Voyage Albanie"
   },
+  "/fr/trip/boat-tours/": {
+    "file": "fr/trip/boat-tours/index.html",
+    "title": "Boat Tours in Albania &#8211; Voyage Albanie"
+  },
+  "/trip/city-sightseeing-in-albania/": {
+    "file": "trip/city-sightseeing-in-albania/index.html",
+    "title": "City Sightseeing in Albania &#8211; Voyage Albanie"
+  },
+  "/trip/history-unesco-sites-in-albania/": {
+    "file": "trip/history-unesco-sites-in-albania/index.html",
+    "title": "History &amp; Unesco Sites in Albania &#8211; Voyage Albanie"
+  },
   "/fr/trip/couples-package/": {
     "file": "fr/trip/couples-package/index.html",
     "title": "Couples Package &#8211; Voyage Albanie"
   },
-  "/fr": {
-    "file": "fr/index.html",
-    "title": "Voyage Albanie"
+  "/fr/trip/castle-visit-in-albania/": {
+    "file": "fr/trip/castle-visit-in-albania/index.html",
+    "title": "Castle Visit in Albania &#8211; Voyage Albanie"
   },
   "/trip/ancient-ruins-to-visit-in-albania/": {
     "file": "trip/ancient-ruins-to-visit-in-albania/index.html",
@@ -267,41 +267,25 @@
     "file": "fr/activities/ancient-ruins/index.html",
     "title": "Ancient Ruins &#8211; Voyage Albanie"
   },
-  "/fr/activities/boat-tours/": {
-    "file": "fr/activities/boat-tours/index.html",
-    "title": "Boat Tours &#8211; Voyage Albanie"
+  "/fr/activities/city-sightseeing/": {
+    "file": "fr/activities/city-sightseeing/index.html",
+    "title": "City Sightseeing &#8211; Voyage Albanie"
   },
   "/fr/activities/castle-visit/": {
     "file": "fr/activities/castle-visit/index.html",
     "title": "Castle Visit &#8211; Voyage Albanie"
   },
-  "/trip/city-sightseeing-in-albania/": {
-    "file": "trip/city-sightseeing-in-albania/index.html",
-    "title": "City Sightseeing in Albania &#8211; Voyage Albanie"
+  "/trip/kayaking-in-albania/": {
+    "file": "trip/kayaking-in-albania/index.html",
+    "title": "Kayaking in Albania &#8211; Voyage Albanie"
   },
-  "/fr/activities/city-sightseeing/": {
-    "file": "fr/activities/city-sightseeing/index.html",
-    "title": "City Sightseeing &#8211; Voyage Albanie"
+  "/fr/activities/boat-tours/": {
+    "file": "fr/activities/boat-tours/index.html",
+    "title": "Boat Tours &#8211; Voyage Albanie"
   },
-  "/trip/albanian-gastronomy/": {
-    "file": "trip/albanian-gastronomy/index.html",
-    "title": "Albanian Gastronomy &#8211; Voyage Albanie"
-  },
-  "/fr/activities/gastonomy/": {
-    "file": "fr/activities/gastonomy/index.html",
-    "title": "Gastronomy &#8211; Voyage Albanie"
-  },
-  "/trip/history-unesco-sites-in-albania/": {
-    "file": "trip/history-unesco-sites-in-albania/index.html",
-    "title": "History &amp; Unesco Sites in Albania &#8211; Voyage Albanie"
-  },
-  "/fr/activities/history-unesco/": {
-    "file": "fr/activities/history-unesco/index.html",
-    "title": "History &amp; Unesco &#8211; Voyage Albanie"
-  },
-  "/fr/activities/kayak/": {
-    "file": "fr/activities/kayak/index.html",
-    "title": "Kayak &#8211; Voyage Albanie"
+  "/fr": {
+    "file": "fr/index.html",
+    "title": "Voyage Albanie"
   },
   "/trip/mountains-albanian-alps/": {
     "file": "trip/mountains-albanian-alps/index.html",
@@ -311,9 +295,33 @@
     "file": "fr/activities/mountain-and-albanian-alps/index.html",
     "title": "Mountain and Albanian Alps &#8211; Voyage Albanie"
   },
+  "/trip/albanian-gastronomy/": {
+    "file": "trip/albanian-gastronomy/index.html",
+    "title": "Albanian Gastronomy &#8211; Voyage Albanie"
+  },
+  "/fr/activities/gastonomy/": {
+    "file": "fr/activities/gastonomy/index.html",
+    "title": "Gastronomy &#8211; Voyage Albanie"
+  },
+  "/fr/activities/history-unesco/": {
+    "file": "fr/activities/history-unesco/index.html",
+    "title": "History &amp; Unesco &#8211; Voyage Albanie"
+  },
+  "/fr/activities/kayak/": {
+    "file": "fr/activities/kayak/index.html",
+    "title": "Kayak &#8211; Voyage Albanie"
+  },
   "/fr/activities/nightlife/": {
     "file": "fr/activities/nightlife/index.html",
     "title": "Nightlife &#8211; Voyage Albanie"
+  },
+  "/fr/destinations/gjipe/": {
+    "file": "fr/destinations/gjipe/index.html",
+    "title": "Gjipe &#8211; Voyage Albanie"
+  },
+  "/fr/destinations/gjirokaster/": {
+    "file": "fr/destinations/gjirokaster/index.html",
+    "title": "Gjirokaster &#8211; Voyage Albanie"
   },
   "/fr/destinations/berat/": {
     "file": "fr/destinations/berat/index.html",
@@ -339,13 +347,9 @@
     "file": "fr/destinations/durres/index.html",
     "title": "Durres &#8211; Voyage Albanie"
   },
-  "/fr/destinations/gjipe/": {
-    "file": "fr/destinations/gjipe/index.html",
-    "title": "Gjipe &#8211; Voyage Albanie"
-  },
-  "/fr/destinations/gjirokaster/": {
-    "file": "fr/destinations/gjirokaster/index.html",
-    "title": "Gjirokaster &#8211; Voyage Albanie"
+  "/fr/destinations/korce/": {
+    "file": "fr/destinations/korce/index.html",
+    "title": "Korce &#8211; Voyage Albanie"
   },
   "/fr/destinations/jale/": {
     "file": "fr/destinations/jale/index.html",
@@ -359,10 +363,6 @@
     "file": "fr/destinations/himare/index.html",
     "title": "Himare &#8211; Voyage Albanie"
   },
-  "/fr/destinations/korce/": {
-    "file": "fr/destinations/korce/index.html",
-    "title": "Korce &#8211; Voyage Albanie"
-  },
   "/fr/destinations/kruje/": {
     "file": "fr/destinations/kruje/index.html",
     "title": "Kruje &#8211; Voyage Albanie"
@@ -370,6 +370,14 @@
   "/fr/destinations/ksamil/": {
     "file": "fr/destinations/ksamil/index.html",
     "title": "Ksamil &#8211; Voyage Albanie"
+  },
+  "/fr/destinations/tirana/": {
+    "file": "fr/destinations/tirana/index.html",
+    "title": "Tirana &#8211; Voyage Albanie"
+  },
+  "/fr/destinations/shkoder/": {
+    "file": "fr/destinations/shkoder/index.html",
+    "title": "Shkoder &#8211; Voyage Albanie"
   },
   "/fr/destinations/blue-eye/": {
     "file": "fr/destinations/blue-eye/index.html",
@@ -379,65 +387,57 @@
     "file": "fr/destinations/sarande/index.html",
     "title": "Sarande &#8211; Voyage Albanie"
   },
-  "/fr/destinations/shkoder/": {
-    "file": "fr/destinations/shkoder/index.html",
-    "title": "Shkoder &#8211; Voyage Albanie"
-  },
-  "/fr/destinations/tirana/": {
-    "file": "fr/destinations/tirana/index.html",
-    "title": "Tirana &#8211; Voyage Albanie"
-  },
   "/fr/destinations/vlore/": {
     "file": "fr/destinations/vlore/index.html",
     "title": "Vlore &#8211; Voyage Albanie"
-  },
-  "/fr/trip/sunset-trip-private-tour/": {
-    "file": "fr/trip/sunset-trip-private-tour/index.html",
-    "title": "Sunset Trip – Private Tour &#8211; Voyage Albanie"
   },
   "/fr/trip/lumi-i-shales-liqeni-i-komanit-full-day-trip/": {
     "file": "fr/trip/lumi-i-shales-liqeni-i-komanit-full-day-trip/index.html",
     "title": "Komani Lake &amp; Shala River &#8211; Voyage Albanie"
   },
-  "/fr/trip/grama-bay/": {
-    "file": "fr/trip/grama-bay/index.html",
-    "title": "Grama Bay &#8211; Boat Tour &#8211; Voyage Albanie"
+  "/fr/trip/sunset-trip-private-tour/": {
+    "file": "fr/trip/sunset-trip-private-tour/index.html",
+    "title": "Sunset Trip – Private Tour &#8211; Voyage Albanie"
   },
   "/fr/trip/porto-palermo/": {
     "file": "fr/trip/porto-palermo/index.html",
     "title": "Porto Palermo &#8211; Day Tour &#8211; Voyage Albanie"
   },
-  "/fr/trip/coastline-tour/": {
-    "file": "fr/trip/coastline-tour/index.html",
-    "title": "Coastline Tour &#8211; Voyage Albanie"
+  "/fr/trip/page/2/": {
+    "file": "fr/trip/page/2/index.html",
+    "title": "Trips &#8211; Page 2 &#8211; Voyage Albanie"
   },
   "/fr/trip/pirates-cave/": {
     "file": "fr/trip/pirates-cave/index.html",
     "title": "Pirates Cave &#8211; Voyage Albanie"
   },
-  "/fr/trip/page/2/": {
-    "file": "fr/trip/page/2/index.html",
-    "title": "Trips &#8211; Page 2 &#8211; Voyage Albanie"
+  "/fr/trip/coastline-tour/": {
+    "file": "fr/trip/coastline-tour/index.html",
+    "title": "Coastline Tour &#8211; Voyage Albanie"
   },
-  "/fr/trip/kayaking-in-albania/": {
-    "file": "fr/trip/kayaking-in-albania/index.html",
-    "title": "Kayaking in Albania &#8211; Voyage Albanie"
+  "/fr/trip/grama-bay/": {
+    "file": "fr/trip/grama-bay/index.html",
+    "title": "Grama Bay &#8211; Boat Tour &#8211; Voyage Albanie"
   },
-  "/fr/trip/city-sightseeing-in-albania/": {
-    "file": "fr/trip/city-sightseeing-in-albania/index.html",
-    "title": "City Sightseeing in Albania &#8211; Voyage Albanie"
+  "/fr/trip/history-unesco-sites-in-albania/": {
+    "file": "fr/trip/history-unesco-sites-in-albania/index.html",
+    "title": "History &amp; Unesco Sites in Albania &#8211; Voyage Albanie"
   },
   "/fr/trip/ancient-ruins-to-visit-in-albania/": {
     "file": "fr/trip/ancient-ruins-to-visit-in-albania/index.html",
     "title": "Ancient Ruins to Visit in Albania &#8211; Voyage Albanie"
   },
+  "/fr/trip/city-sightseeing-in-albania/": {
+    "file": "fr/trip/city-sightseeing-in-albania/index.html",
+    "title": "City Sightseeing in Albania &#8211; Voyage Albanie"
+  },
+  "/fr/trip/kayaking-in-albania/": {
+    "file": "fr/trip/kayaking-in-albania/index.html",
+    "title": "Kayaking in Albania &#8211; Voyage Albanie"
+  },
   "/fr/trip/albanian-gastronomy/": {
     "file": "fr/trip/albanian-gastronomy/index.html",
     "title": "Albanian Gastronomy &#8211; Voyage Albanie"
-  },
-  "/fr/trip/history-unesco-sites-in-albania/": {
-    "file": "fr/trip/history-unesco-sites-in-albania/index.html",
-    "title": "History &amp; Unesco Sites in Albania &#8211; Voyage Albanie"
   },
   "/fr/trip/mountains-albanian-alps/": {
     "file": "fr/trip/mountains-albanian-alps/index.html",

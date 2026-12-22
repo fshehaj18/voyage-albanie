@@ -12,6 +12,7 @@
     "dev": "node server.mjs",
     "check": "node --check server.mjs && node --check local.js",
     "audit:pages": "node reference/audit.mjs",
+    "refresh": "node reference/clone.mjs --refresh",
     "check:repo": "node reference/check-repository.mjs",
     "test:browser": "node reference/verify.mjs"
   },
