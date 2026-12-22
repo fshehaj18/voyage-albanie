@@ -12,11 +12,16 @@
     "dev": "node server.mjs",
     "check": "node --check server.mjs && node --check local.js",
     "audit:pages": "node reference/audit.mjs",
-    "refresh": "node reference/clone.mjs --refresh",
+    "refresh": "node reference/clone.mjs --refresh && npm run optimize",
+    "optimize": "node reference/optimize.mjs",
+    "test:performance": "node reference/performance.mjs",
+    "test:http": "node reference/http-performance.mjs",
     "check:repo": "node reference/check-repository.mjs",
     "test:browser": "node reference/verify.mjs"
   },
   "devDependencies": {
-    "playwright": "1.56.1"
+    "esbuild": "0.25.12",
+    "playwright": "1.56.1",
+    "sharp": "0.33.5"
   }
 }

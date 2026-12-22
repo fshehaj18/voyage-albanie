@@ -1,4 +1,7 @@
 .e-con.e-parent{--e-con-lazyload:0}
+.elementor img.tg-hero-thumb{object-fit:cover;max-width:none;width:100%;height:100%}
+.tg-hero-bottom-shape svg path,.tg-hero-bottom-shape-2 svg path{animation:none!important}
+@media(prefers-reduced-motion:reduce){.tg-hero-thumb,.wow,[class*="tg-shape"]{animation:none!important;transition:none!important}}
 .elementor-invisible{visibility:visible}
 .local-form-status{margin-top:14px;font:500 14px/1.6 sans-serif;color:#4f10e9}
 .local-form-status:empty{display:none}

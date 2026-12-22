@@ -1,0 +1,2909 @@
+{
+  "/assets/1-2-3bc55960f165.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 3199706,
+    "variants": [
+      {
+        "local": "/assets/perf-779abcf0d3374ec5-320.webp",
+        "width": 320,
+        "bytes": 4716
+      },
+      {
+        "local": "/assets/perf-c33ce0b8427afe05-640.webp",
+        "width": 640,
+        "bytes": 15422
+      },
+      {
+        "local": "/assets/perf-123d0c9bfc9744d8-960.webp",
+        "width": 960,
+        "bytes": 29954
+      },
+      {
+        "local": "/assets/perf-ec2ba5659e55039f-1440.webp",
+        "width": 1440,
+        "bytes": 55408
+      },
+      {
+        "local": "/assets/perf-9182587213058885-1920.webp",
+        "width": 1920,
+        "bytes": 83684
+      }
+    ]
+  },
+  "/assets/1-72a6d6a0b81c.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 8579483,
+    "variants": [
+      {
+        "local": "/assets/perf-b08112c87415f590-320.webp",
+        "width": 320,
+        "bytes": 29130
+      },
+      {
+        "local": "/assets/perf-5d8141840b82bf76-640.webp",
+        "width": 640,
+        "bytes": 121574
+      },
+      {
+        "local": "/assets/perf-2e0929f82987fea7-960.webp",
+        "width": 960,
+        "bytes": 260646
+      },
+      {
+        "local": "/assets/perf-9eaa0809fa6a01ee-1440.webp",
+        "width": 1440,
+        "bytes": 502956
+      },
+      {
+        "local": "/assets/perf-61d4d23ee734b645-1920.webp",
+        "width": 1920,
+        "bytes": 721248
+      }
+    ]
+  },
+  "/assets/1-c721752c2960.webp": {
+    "width": 1920,
+    "height": 739,
+    "originalBytes": 351032,
+    "variants": [
+      {
+        "local": "/assets/perf-05dc3de0f2acf25f-320.webp",
+        "width": 320,
+        "bytes": 11770
+      },
+      {
+        "local": "/assets/perf-039ce2a38d7de9d1-640.webp",
+        "width": 640,
+        "bytes": 45802
+      },
+      {
+        "local": "/assets/perf-1116821883a98253-960.webp",
+        "width": 960,
+        "bytes": 100616
+      },
+      {
+        "local": "/assets/perf-d5008567d65c9369-1440.webp",
+        "width": 1440,
+        "bytes": 200788
+      },
+      {
+        "local": "/assets/perf-e426a07d9581679d-1920.webp",
+        "width": 1920,
+        "bytes": 357394
+      }
+    ]
+  },
+  "/assets/10-c8f9eda9e347.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 1845259,
+    "variants": [
+      {
+        "local": "/assets/perf-174b84eab5260357-320.webp",
+        "width": 320,
+        "bytes": 8320
+      },
+      {
+        "local": "/assets/perf-be78fcb91bc5a03c-640.webp",
+        "width": 640,
+        "bytes": 25880
+      },
+      {
+        "local": "/assets/perf-577a7496b3fcd38c-960.webp",
+        "width": 960,
+        "bytes": 45476
+      },
+      {
+        "local": "/assets/perf-6aa7b1a0d942b4da-1440.webp",
+        "width": 1440,
+        "bytes": 72328
+      },
+      {
+        "local": "/assets/perf-e9d7a0efbfd47a07-1920.webp",
+        "width": 1920,
+        "bytes": 97716
+      }
+    ]
+  },
+  "/assets/11-6eb78c50ecea.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 2119162,
+    "variants": [
+      {
+        "local": "/assets/perf-8198a809cf33f174-320.webp",
+        "width": 320,
+        "bytes": 12546
+      },
+      {
+        "local": "/assets/perf-e51f60ac1c1b9685-640.webp",
+        "width": 640,
+        "bytes": 38134
+      },
+      {
+        "local": "/assets/perf-fcd69e949ed98657-960.webp",
+        "width": 960,
+        "bytes": 65408
+      },
+      {
+        "local": "/assets/perf-ed50f1dad1cd53f4-1440.webp",
+        "width": 1440,
+        "bytes": 104626
+      },
+      {
+        "local": "/assets/perf-d69ba685fa3f694c-1920.webp",
+        "width": 1920,
+        "bytes": 143510
+      }
+    ]
+  },
+  "/assets/2-1-600x810-574b4284825e.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 851384,
+    "variants": [
+      {
+        "local": "/assets/perf-7c74595720329c7e-320.webp",
+        "width": 320,
+        "bytes": 25762
+      },
+      {
+        "local": "/assets/perf-af4c37166c026a6f-600.webp",
+        "width": 600,
+        "bytes": 66624
+      }
+    ]
+  },
+  "/assets/2-2-c3b939914d69.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 4598217,
+    "variants": [
+      {
+        "local": "/assets/perf-45a7081d21145bd7-320.webp",
+        "width": 320,
+        "bytes": 17678
+      },
+      {
+        "local": "/assets/perf-2b5230dfd2783de4-640.webp",
+        "width": 640,
+        "bytes": 62814
+      },
+      {
+        "local": "/assets/perf-69b25a597e14edf5-960.webp",
+        "width": 960,
+        "bytes": 123974
+      },
+      {
+        "local": "/assets/perf-42552653f7e3fb5c-1440.webp",
+        "width": 1440,
+        "bytes": 243042
+      },
+      {
+        "local": "/assets/perf-13b188d929aeb481-1920.webp",
+        "width": 1920,
+        "bytes": 377254
+      }
+    ]
+  },
+  "/assets/2-3525d10e1f8a.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 6747155,
+    "variants": [
+      {
+        "local": "/assets/perf-b0372683252212a2-320.webp",
+        "width": 320,
+        "bytes": 18218
+      },
+      {
+        "local": "/assets/perf-3442b8da827f2bcb-640.webp",
+        "width": 640,
+        "bytes": 62320
+      },
+      {
+        "local": "/assets/perf-ce59503196cf0052-960.webp",
+        "width": 960,
+        "bytes": 113918
+      },
+      {
+        "local": "/assets/perf-aba6aed2201cca60-1440.webp",
+        "width": 1440,
+        "bytes": 187652
+      },
+      {
+        "local": "/assets/perf-c5f94ddfd65d4d42-1920.webp",
+        "width": 1920,
+        "bytes": 259226
+      }
+    ]
+  },
+  "/assets/290x195-62a450985dc7.png": {
+    "width": 290,
+    "height": 195,
+    "originalBytes": 127157,
+    "variants": [
+      {
+        "local": "/assets/perf-996bb4703e478c85-290.webp",
+        "width": 290,
+        "bytes": 18042
+      }
+    ]
+  },
+  "/assets/290x286-b0c0c059a7ab.png": {
+    "width": 290,
+    "height": 286,
+    "originalBytes": 138237,
+    "variants": [
+      {
+        "local": "/assets/perf-bb043c2cb184f374-290.webp",
+        "width": 290,
+        "bytes": 13906
+      }
+    ]
+  },
+  "/assets/290x329-e2def24faa2a.png": {
+    "width": 290,
+    "height": 329,
+    "originalBytes": 146702,
+    "variants": [
+      {
+        "local": "/assets/perf-0e0b042ed47af88d-290.webp",
+        "width": 290,
+        "bytes": 13070
+      }
+    ]
+  },
+  "/assets/3-1-600x810-8f0621f6e4c4.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 911994,
+    "variants": [
+      {
+        "local": "/assets/perf-ec9efa99b2be7d5b-320.webp",
+        "width": 320,
+        "bytes": 33678
+      },
+      {
+        "local": "/assets/perf-0dc3246e0d129de6-600.webp",
+        "width": 600,
+        "bytes": 87952
+      }
+    ]
+  },
+  "/assets/3-2-c8d59deb03a7.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 2107343,
+    "variants": [
+      {
+        "local": "/assets/perf-8a5ea40dec4aa35f-320.webp",
+        "width": 320,
+        "bytes": 8734
+      },
+      {
+        "local": "/assets/perf-8099d491d0718da6-640.webp",
+        "width": 640,
+        "bytes": 30346
+      },
+      {
+        "local": "/assets/perf-6a974612a8bd992d-960.webp",
+        "width": 960,
+        "bytes": 59058
+      },
+      {
+        "local": "/assets/perf-63359afa65ef3e1a-1440.webp",
+        "width": 1440,
+        "bytes": 104044
+      },
+      {
+        "local": "/assets/perf-3b693b44d099039d-1920.webp",
+        "width": 1920,
+        "bytes": 146216
+      }
+    ]
+  },
+  "/assets/3-bb542b0164e0.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 6429471,
+    "variants": [
+      {
+        "local": "/assets/perf-d057486293e085f5-320.webp",
+        "width": 320,
+        "bytes": 17450
+      },
+      {
+        "local": "/assets/perf-4bcc3ad26b3645e6-640.webp",
+        "width": 640,
+        "bytes": 58866
+      },
+      {
+        "local": "/assets/perf-299acd5bf4e7f61a-960.webp",
+        "width": 960,
+        "bytes": 107716
+      },
+      {
+        "local": "/assets/perf-cab063c22e74fe2c-1440.webp",
+        "width": 1440,
+        "bytes": 179486
+      },
+      {
+        "local": "/assets/perf-f0a2adf931a56a58-1920.webp",
+        "width": 1920,
+        "bytes": 245640
+      }
+    ]
+  },
+  "/assets/4-70be24e32fb9.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 7484175,
+    "variants": [
+      {
+        "local": "/assets/perf-3709c832cf7a721c-320.webp",
+        "width": 320,
+        "bytes": 15960
+      },
+      {
+        "local": "/assets/perf-b8bf7df165cb4e25-640.webp",
+        "width": 640,
+        "bytes": 67954
+      },
+      {
+        "local": "/assets/perf-3cfa06d1a36c3dee-960.webp",
+        "width": 960,
+        "bytes": 165384
+      },
+      {
+        "local": "/assets/perf-a2c6971d5ee0f6b0-1440.webp",
+        "width": 1440,
+        "bytes": 366958
+      },
+      {
+        "local": "/assets/perf-80414cba76533eab-1920.webp",
+        "width": 1920,
+        "bytes": 572860
+      }
+    ]
+  },
+  "/assets/4-cc7335a84e5e.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 3482502,
+    "variants": [
+      {
+        "local": "/assets/perf-60693820076cc9d1-320.webp",
+        "width": 320,
+        "bytes": 18264
+      },
+      {
+        "local": "/assets/perf-315294b70e033843-640.webp",
+        "width": 640,
+        "bytes": 62234
+      },
+      {
+        "local": "/assets/perf-4ac2fafb068dd518-960.webp",
+        "width": 960,
+        "bytes": 113378
+      },
+      {
+        "local": "/assets/perf-01ee81e9db71b9af-1440.webp",
+        "width": 1440,
+        "bytes": 190644
+      },
+      {
+        "local": "/assets/perf-4017dd40587c1708-1920.webp",
+        "width": 1920,
+        "bytes": 262508
+      }
+    ]
+  },
+  "/assets/5-1-67092bbfbf99.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 3817185,
+    "variants": [
+      {
+        "local": "/assets/perf-d3b75add2868314e-320.webp",
+        "width": 320,
+        "bytes": 18088
+      },
+      {
+        "local": "/assets/perf-102f11cdbf6b211f-640.webp",
+        "width": 640,
+        "bytes": 63272
+      },
+      {
+        "local": "/assets/perf-d74749e22efcc802-960.webp",
+        "width": 960,
+        "bytes": 118918
+      },
+      {
+        "local": "/assets/perf-3fa90aa6e19bd45d-1440.webp",
+        "width": 1440,
+        "bytes": 207044
+      },
+      {
+        "local": "/assets/perf-5605403ee2f12446-1920.webp",
+        "width": 1920,
+        "bytes": 291598
+      }
+    ]
+  },
+  "/assets/5-ffd6cf0dc024.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 6652567,
+    "variants": [
+      {
+        "local": "/assets/perf-e3a3950e40d95f8b-320.webp",
+        "width": 320,
+        "bytes": 18352
+      },
+      {
+        "local": "/assets/perf-4f31f321d2e5315a-640.webp",
+        "width": 640,
+        "bytes": 68732
+      },
+      {
+        "local": "/assets/perf-3006c5b4cf175a5d-960.webp",
+        "width": 960,
+        "bytes": 151364
+      },
+      {
+        "local": "/assets/perf-07c66990aace3672-1440.webp",
+        "width": 1440,
+        "bytes": 313360
+      },
+      {
+        "local": "/assets/perf-b76acf8fbfec2174-1920.webp",
+        "width": 1920,
+        "bytes": 479184
+      }
+    ]
+  },
+  "/assets/6-6c501ed24473.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 7383378,
+    "variants": [
+      {
+        "local": "/assets/perf-e70eb59645f789ca-320.webp",
+        "width": 320,
+        "bytes": 18236
+      },
+      {
+        "local": "/assets/perf-a96daae0d24f8726-640.webp",
+        "width": 640,
+        "bytes": 67042
+      },
+      {
+        "local": "/assets/perf-56ad3339f66c4037-960.webp",
+        "width": 960,
+        "bytes": 142364
+      },
+      {
+        "local": "/assets/perf-8f14e01fbbca0cb2-1440.webp",
+        "width": 1440,
+        "bytes": 291520
+      },
+      {
+        "local": "/assets/perf-4eadeeeecbe281cf-1920.webp",
+        "width": 1920,
+        "bytes": 459310
+      }
+    ]
+  },
+  "/assets/7-deb46deecb33.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 7644560,
+    "variants": [
+      {
+        "local": "/assets/perf-68e0dac4a35c3b7e-320.webp",
+        "width": 320,
+        "bytes": 19902
+      },
+      {
+        "local": "/assets/perf-9f33e4930775a93c-640.webp",
+        "width": 640,
+        "bytes": 71842
+      },
+      {
+        "local": "/assets/perf-7b1ec1a3b170f0c1-960.webp",
+        "width": 960,
+        "bytes": 141826
+      },
+      {
+        "local": "/assets/perf-74ec092608ed5ede-1440.webp",
+        "width": 1440,
+        "bytes": 252228
+      },
+      {
+        "local": "/assets/perf-5a3c35b6c7d30f0d-1920.webp",
+        "width": 1920,
+        "bytes": 361332
+      }
+    ]
+  },
+  "/assets/8-6052084a94f1.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 1080522,
+    "variants": [
+      {
+        "local": "/assets/perf-4ace518fd7bd61ca-320.webp",
+        "width": 320,
+        "bytes": 5322
+      },
+      {
+        "local": "/assets/perf-cc67cf6481bbbf77-640.webp",
+        "width": 640,
+        "bytes": 12954
+      },
+      {
+        "local": "/assets/perf-e94255e1437441d5-960.webp",
+        "width": 960,
+        "bytes": 21506
+      },
+      {
+        "local": "/assets/perf-dc6dbd1439038911-1440.webp",
+        "width": 1440,
+        "bytes": 36146
+      },
+      {
+        "local": "/assets/perf-8fef279becdbf63e-1920.webp",
+        "width": 1920,
+        "bytes": 52572
+      }
+    ]
+  },
+  "/assets/BOTTOM-LEFT-d7ac89053ead.png": {
+    "width": 177,
+    "height": 137,
+    "originalBytes": 65405,
+    "variants": []
+  },
+  "/assets/BOTTOM-RIGHT-38c1b28f98fe.png": {
+    "width": 177,
+    "height": 137,
+    "originalBytes": 65066,
+    "variants": []
+  },
+  "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-404e84f82b68.jpg": {
+    "width": 600,
+    "height": 719,
+    "originalBytes": 98085,
+    "variants": [
+      {
+        "local": "/assets/perf-10899b772c81eaf7-320.webp",
+        "width": 320,
+        "bytes": 24510
+      },
+      {
+        "local": "/assets/perf-9d53b270d1973a35-600.webp",
+        "width": 600,
+        "bytes": 76116
+      }
+    ]
+  },
+  "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-667d59959ca7.jpg": {
+    "width": 600,
+    "height": 719,
+    "originalBytes": 81759,
+    "variants": [
+      {
+        "local": "/assets/perf-ed69f3b919b91632-320.webp",
+        "width": 320,
+        "bytes": 24222
+      },
+      {
+        "local": "/assets/perf-8b8af039ade8663f-600.webp",
+        "width": 600,
+        "bytes": 58132
+      }
+    ]
+  },
+  "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-793f1fca4b36.jpg": {
+    "width": 600,
+    "height": 719,
+    "originalBytes": 97663,
+    "variants": [
+      {
+        "local": "/assets/perf-cc1f750c140fa0c5-320.webp",
+        "width": 320,
+        "bytes": 24954
+      },
+      {
+        "local": "/assets/perf-37ff05d6221a071b-600.webp",
+        "width": 600,
+        "bytes": 75776
+      }
+    ]
+  },
+  "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-941e46f313e0.jpg": {
+    "width": 600,
+    "height": 719,
+    "originalBytes": 64828,
+    "variants": [
+      {
+        "local": "/assets/perf-49e8773cacb457be-320.webp",
+        "width": 320,
+        "bytes": 17644
+      },
+      {
+        "local": "/assets/perf-6ad116d9fadd18e9-600.webp",
+        "width": 600,
+        "bytes": 42396
+      }
+    ]
+  },
+  "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-9fd0a0c27fe6.jpg": {
+    "width": 600,
+    "height": 719,
+    "originalBytes": 88563,
+    "variants": [
+      {
+        "local": "/assets/perf-b787bc43744103f8-320.webp",
+        "width": 320,
+        "bytes": 22938
+      },
+      {
+        "local": "/assets/perf-1b6dda0792ba3f8a-600.webp",
+        "width": 600,
+        "bytes": 63330
+      }
+    ]
+  },
+  "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-d83a264a4fbe.jpg": {
+    "width": 600,
+    "height": 719,
+    "originalBytes": 91066,
+    "variants": [
+      {
+        "local": "/assets/perf-5f461b0b21821e56-320.webp",
+        "width": 320,
+        "bytes": 22946
+      },
+      {
+        "local": "/assets/perf-ac1ce9387284d507-600.webp",
+        "width": 600,
+        "bytes": 66978
+      }
+    ]
+  },
+  "/assets/Our-cozy-One-Bedroom-Villa-is-the-perfect-place-to-relax-recharge-f2cab6646142.jpg": {
+    "width": 600,
+    "height": 719,
+    "originalBytes": 40289,
+    "variants": [
+      {
+        "local": "/assets/perf-a42738c39f3c739f-320.webp",
+        "width": 320,
+        "bytes": 9260
+      },
+      {
+        "local": "/assets/perf-ccf1eea3ed547661-600.webp",
+        "width": 600,
+        "bytes": 20944
+      }
+    ]
+  },
+  "/assets/PHOTO-2025-07-09-12-30-20-2-600x810-e044d3f1d865.jpg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 58213,
+    "variants": [
+      {
+        "local": "/assets/perf-a26a4758db849634-320.webp",
+        "width": 320,
+        "bytes": 9682
+      },
+      {
+        "local": "/assets/perf-d40276bcdc913ba5-600.webp",
+        "width": 600,
+        "bytes": 23366
+      }
+    ]
+  },
+  "/assets/PHOTO-2025-07-09-12-31-31-600x810-2a1813b5e561.jpg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 42342,
+    "variants": [
+      {
+        "local": "/assets/perf-cde055e22c443142-320.webp",
+        "width": 320,
+        "bytes": 7644
+      },
+      {
+        "local": "/assets/perf-04e749f0ae8fcfff-600.webp",
+        "width": 600,
+        "bytes": 17500
+      }
+    ]
+  },
+  "/assets/PHOTO-2025-07-09-12-31-34-2-600x810-55541e504d83.jpg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 89388,
+    "variants": [
+      {
+        "local": "/assets/perf-2cc353268532688b-320.webp",
+        "width": 320,
+        "bytes": 20674
+      },
+      {
+        "local": "/assets/perf-5971568dd28e145f-600.webp",
+        "width": 600,
+        "bytes": 54762
+      }
+    ]
+  },
+  "/assets/PHOTO-2025-07-09-12-31-34-600x810-22f484ae5d84.jpg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 76062,
+    "variants": [
+      {
+        "local": "/assets/perf-1855fb65a8c3ca20-320.webp",
+        "width": 320,
+        "bytes": 16642
+      },
+      {
+        "local": "/assets/perf-716a4c6f3624d829-600.webp",
+        "width": 600,
+        "bytes": 43982
+      }
+    ]
+  },
+  "/assets/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-374x-28166a30b42c.webp": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 114770,
+    "variants": [
+      {
+        "local": "/assets/perf-d2005ff302b30320-320.webp",
+        "width": 320,
+        "bytes": 10824
+      },
+      {
+        "local": "/assets/perf-ffce5ffd0d189c43-374.webp",
+        "width": 374,
+        "bytes": 16556
+      }
+    ]
+  },
+  "/assets/Private-Sunset-Boat-Tour-in-Miami-Miami-On-The-Water-Cruises-65370677c893.webp": {
+    "width": 1400,
+    "height": 749,
+    "originalBytes": 1045634,
+    "variants": [
+      {
+        "local": "/assets/perf-1ea33ac4a3575df5-320.webp",
+        "width": 320,
+        "bytes": 11340
+      },
+      {
+        "local": "/assets/perf-9559aa7ff2763c6a-640.webp",
+        "width": 640,
+        "bytes": 34820
+      },
+      {
+        "local": "/assets/perf-91c27675f203d9c6-960.webp",
+        "width": 960,
+        "bytes": 61430
+      },
+      {
+        "local": "/assets/perf-4a40ea870b0ad1e1-1400.webp",
+        "width": 1400,
+        "bytes": 109302
+      }
+    ]
+  },
+  "/assets/TOP-LEFT-dab5d6efb648.png": {
+    "width": 288,
+    "height": 203,
+    "originalBytes": 70598,
+    "variants": [
+      {
+        "local": "/assets/perf-697202dd80a57b0b-288.webp",
+        "width": 288,
+        "bytes": 4132
+      }
+    ]
+  },
+  "/assets/TOP-RIGHT-8cffee3cf4b3.png": {
+    "width": 291,
+    "height": 203,
+    "originalBytes": 136229,
+    "variants": [
+      {
+        "local": "/assets/perf-86de8471c0c52f68-291.webp",
+        "width": 291,
+        "bytes": 9310
+      }
+    ]
+  },
+  "/assets/Untitled-design-1-0699989c43b3.png": {
+    "width": 51,
+    "height": 50,
+    "originalBytes": 5914,
+    "variants": []
+  },
+  "/assets/Untitled-design-10-1-1-500x500-3b830e927cb2.webp": {
+    "width": 500,
+    "height": 500,
+    "originalBytes": 26034,
+    "variants": [
+      {
+        "local": "/assets/perf-ebdd9e73b0c4d288-320.webp",
+        "width": 320,
+        "bytes": 9638
+      },
+      {
+        "local": "/assets/perf-8c86dfc9611c3356-500.webp",
+        "width": 500,
+        "bytes": 19616
+      }
+    ]
+  },
+  "/assets/Untitled-design-10-1-1-f8771b082e56.webp": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 96178,
+    "variants": [
+      {
+        "local": "/assets/perf-8920526e97553d28-320.webp",
+        "width": 320,
+        "bytes": 8080
+      },
+      {
+        "local": "/assets/perf-3233d03e3b774bf1-640.webp",
+        "width": 640,
+        "bytes": 20158
+      },
+      {
+        "local": "/assets/perf-2975a2ab71f93f1a-960.webp",
+        "width": 960,
+        "bytes": 32586
+      },
+      {
+        "local": "/assets/perf-450011d2cac5ae2e-1440.webp",
+        "width": 1440,
+        "bytes": 52880
+      },
+      {
+        "local": "/assets/perf-5cb76e052e5c1b88-1920.webp",
+        "width": 1920,
+        "bytes": 71892
+      }
+    ]
+  },
+  "/assets/Untitled-design-10-1e9b8a685c94.png": {
+    "width": 449,
+    "height": 547,
+    "originalBytes": 417768,
+    "variants": [
+      {
+        "local": "/assets/perf-87a8604747e37cb2-320.webp",
+        "width": 320,
+        "bytes": 19758
+      },
+      {
+        "local": "/assets/perf-1ec62f5e5008d7aa-449.webp",
+        "width": 449,
+        "bytes": 36630
+      }
+    ]
+  },
+  "/assets/Untitled-design-11-1-1-101933f337fe.webp": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 145732,
+    "variants": [
+      {
+        "local": "/assets/perf-0f020f0907bf0921-320.webp",
+        "width": 320,
+        "bytes": 8698
+      },
+      {
+        "local": "/assets/perf-e33e1da7579c68ea-640.webp",
+        "width": 640,
+        "bytes": 21934
+      },
+      {
+        "local": "/assets/perf-aa1e6569b546485d-960.webp",
+        "width": 960,
+        "bytes": 37506
+      },
+      {
+        "local": "/assets/perf-228c25ebcd7a713f-1440.webp",
+        "width": 1440,
+        "bytes": 65536
+      },
+      {
+        "local": "/assets/perf-fbc271577e3530d6-1920.webp",
+        "width": 1920,
+        "bytes": 94522
+      }
+    ]
+  },
+  "/assets/Untitled-design-11-1-1-500x500-a0314d0cd555.webp": {
+    "width": 500,
+    "height": 500,
+    "originalBytes": 26646,
+    "variants": [
+      {
+        "local": "/assets/perf-a40f4ee6364abc7a-320.webp",
+        "width": 320,
+        "bytes": 9596
+      },
+      {
+        "local": "/assets/perf-efc459449b2e611d-500.webp",
+        "width": 500,
+        "bytes": 20408
+      }
+    ]
+  },
+  "/assets/Untitled-design-11-1-1-990x490-61e051cef5f8.webp": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 41042,
+    "variants": [
+      {
+        "local": "/assets/perf-c7b3baeaf496c7ad-320.webp",
+        "width": 320,
+        "bytes": 6172
+      },
+      {
+        "local": "/assets/perf-8af09ad8aeea0da3-640.webp",
+        "width": 640,
+        "bytes": 14992
+      },
+      {
+        "local": "/assets/perf-3c8bb4c93545ec0b-960.webp",
+        "width": 960,
+        "bytes": 24370
+      },
+      {
+        "local": "/assets/perf-1d7e21742e87b887-990.webp",
+        "width": 990,
+        "bytes": 30086
+      }
+    ]
+  },
+  "/assets/Untitled-design-12-2964fb9e8710.png": {
+    "width": 144,
+    "height": 40,
+    "originalBytes": 5277,
+    "variants": []
+  },
+  "/assets/Untitled-design-13-1-1-500x500-e018747f4c3c.webp": {
+    "width": 500,
+    "height": 500,
+    "originalBytes": 35564,
+    "variants": [
+      {
+        "local": "/assets/perf-cfd2480230ed961f-320.webp",
+        "width": 320,
+        "bytes": 12546
+      },
+      {
+        "local": "/assets/perf-cddc88654314c7f8-500.webp",
+        "width": 500,
+        "bytes": 26492
+      }
+    ]
+  },
+  "/assets/Untitled-design-13-1-1-845a2020f08b.webp": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 147144,
+    "variants": [
+      {
+        "local": "/assets/perf-0e66e762da5d457f-320.webp",
+        "width": 320,
+        "bytes": 10664
+      },
+      {
+        "local": "/assets/perf-1f27e2a85c6cfe3a-640.webp",
+        "width": 640,
+        "bytes": 28298
+      },
+      {
+        "local": "/assets/perf-c13c8c9f645bbeb2-960.webp",
+        "width": 960,
+        "bytes": 47852
+      },
+      {
+        "local": "/assets/perf-39a259f48968eb72-1440.webp",
+        "width": 1440,
+        "bytes": 76342
+      },
+      {
+        "local": "/assets/perf-6b9a3d52f8808db0-1920.webp",
+        "width": 1920,
+        "bytes": 105688
+      }
+    ]
+  },
+  "/assets/Untitled-design-15-1-374x226-de088025bdd5.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 218887,
+    "variants": [
+      {
+        "local": "/assets/perf-99c74e4d9e1ec016-320.webp",
+        "width": 320,
+        "bytes": 18590
+      },
+      {
+        "local": "/assets/perf-06c300c82bad2d4e-374.webp",
+        "width": 374,
+        "bytes": 26022
+      }
+    ]
+  },
+  "/assets/Untitled-design-15-1-990x490-800aa73ab32f.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 1081614,
+    "variants": [
+      {
+        "local": "/assets/perf-613d82ed2f2f5d5e-320.webp",
+        "width": 320,
+        "bytes": 16790
+      },
+      {
+        "local": "/assets/perf-5c8c77b9aa6a721d-640.webp",
+        "width": 640,
+        "bytes": 57506
+      },
+      {
+        "local": "/assets/perf-f8cac044939fec18-960.webp",
+        "width": 960,
+        "bytes": 103262
+      },
+      {
+        "local": "/assets/perf-e6806f86fb0007db-990.webp",
+        "width": 990,
+        "bytes": 110022
+      }
+    ]
+  },
+  "/assets/Untitled-design-15-1-d70d69853b07.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 4104146,
+    "variants": [
+      {
+        "local": "/assets/perf-38de515357bffa31-320.webp",
+        "width": 320,
+        "bytes": 21548
+      },
+      {
+        "local": "/assets/perf-9da2b43c59a62fda-640.webp",
+        "width": 640,
+        "bytes": 77996
+      },
+      {
+        "local": "/assets/perf-f66577f6fd37da5f-960.webp",
+        "width": 960,
+        "bytes": 147946
+      },
+      {
+        "local": "/assets/perf-cab097b6b9fb52b8-1440.webp",
+        "width": 1440,
+        "bytes": 252452
+      },
+      {
+        "local": "/assets/perf-02a74d506aad6698-1920.webp",
+        "width": 1920,
+        "bytes": 342416
+      }
+    ]
+  },
+  "/assets/Untitled-design-16-1-600x810-48f534aadb50.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 546398,
+    "variants": [
+      {
+        "local": "/assets/perf-a825231dbf93d61e-320.webp",
+        "width": 320,
+        "bytes": 16360
+      },
+      {
+        "local": "/assets/perf-92e57ae2bd2d00c5-600.webp",
+        "width": 600,
+        "bytes": 36480
+      }
+    ]
+  },
+  "/assets/Untitled-design-17-1-1024x682-847117807335.png": {
+    "width": 1024,
+    "height": 682,
+    "originalBytes": 732185,
+    "variants": [
+      {
+        "local": "/assets/perf-00cd62aec8bc383d-320.webp",
+        "width": 320,
+        "bytes": 10046
+      },
+      {
+        "local": "/assets/perf-edb5c1931b3b8001-640.webp",
+        "width": 640,
+        "bytes": 23600
+      },
+      {
+        "local": "/assets/perf-9bbde34347002ced-960.webp",
+        "width": 960,
+        "bytes": 36720
+      },
+      {
+        "local": "/assets/perf-310dccec040985a8-1024.webp",
+        "width": 1024,
+        "bytes": 38490
+      }
+    ]
+  },
+  "/assets/Untitled-design-18-1-1024x682-6ff70e21e679.png": {
+    "width": 1024,
+    "height": 682,
+    "originalBytes": 847393,
+    "variants": [
+      {
+        "local": "/assets/perf-98921bbde7214f66-320.webp",
+        "width": 320,
+        "bytes": 12768
+      },
+      {
+        "local": "/assets/perf-18e320e621e56d12-640.webp",
+        "width": 640,
+        "bytes": 33870
+      },
+      {
+        "local": "/assets/perf-ca03a35a5334d2d6-960.webp",
+        "width": 960,
+        "bytes": 53322
+      },
+      {
+        "local": "/assets/perf-c6346ecef2d4b088-1024.webp",
+        "width": 1024,
+        "bytes": 57846
+      }
+    ]
+  },
+  "/assets/Untitled-design-18-d7893d065793.png": {
+    "width": 144,
+    "height": 40,
+    "originalBytes": 6384,
+    "variants": []
+  },
+  "/assets/Untitled-design-19-0a7d48ee8b81.png": {
+    "width": 1920,
+    "height": 739,
+    "originalBytes": 2577219,
+    "variants": [
+      {
+        "local": "/assets/perf-b9f9c1178ffc6766-320.webp",
+        "width": 320,
+        "bytes": 10624
+      },
+      {
+        "local": "/assets/perf-d79ee4a0d521fd9c-640.webp",
+        "width": 640,
+        "bytes": 41276
+      },
+      {
+        "local": "/assets/perf-44acb2c152880523-960.webp",
+        "width": 960,
+        "bytes": 89604
+      },
+      {
+        "local": "/assets/perf-e8f8bb26853ddba9-1440.webp",
+        "width": 1440,
+        "bytes": 186514
+      },
+      {
+        "local": "/assets/perf-7f869cdb47c3d466-1920.webp",
+        "width": 1920,
+        "bytes": 304072
+      }
+    ]
+  },
+  "/assets/Untitled-design-19-1-e1779366726349-600x810-b8446c748ed4.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 431722,
+    "variants": [
+      {
+        "local": "/assets/perf-687d80ae9bfd1745-320.webp",
+        "width": 320,
+        "bytes": 12878
+      },
+      {
+        "local": "/assets/perf-14b6acf3b2b79640-600.webp",
+        "width": 600,
+        "bytes": 25242
+      }
+    ]
+  },
+  "/assets/Untitled-design-19-374x226-148d89bbcf52.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 193863,
+    "variants": [
+      {
+        "local": "/assets/perf-a4ff4b17a65f8296-320.webp",
+        "width": 320,
+        "bytes": 15308
+      },
+      {
+        "local": "/assets/perf-d461f9fc7c720675-374.webp",
+        "width": 374,
+        "bytes": 21466
+      }
+    ]
+  },
+  "/assets/Untitled-design-19-600x739-e0b75c3341ea.png": {
+    "width": 600,
+    "height": 739,
+    "originalBytes": 898405,
+    "variants": [
+      {
+        "local": "/assets/perf-d190131db30ba104-320.webp",
+        "width": 320,
+        "bytes": 30320
+      },
+      {
+        "local": "/assets/perf-2d06b7e27d5f52b5-600.webp",
+        "width": 600,
+        "bytes": 92890
+      }
+    ]
+  },
+  "/assets/Untitled-design-19-990x490-cfe28c38a145.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 1027304,
+    "variants": [
+      {
+        "local": "/assets/perf-bb60c859238abf1a-320.webp",
+        "width": 320,
+        "bytes": 13286
+      },
+      {
+        "local": "/assets/perf-58e5014e7a6c5ae1-640.webp",
+        "width": 640,
+        "bytes": 48436
+      },
+      {
+        "local": "/assets/perf-c719ab444eb17391-960.webp",
+        "width": 960,
+        "bytes": 95606
+      },
+      {
+        "local": "/assets/perf-72054fc54d2b02a2-990.webp",
+        "width": 990,
+        "bytes": 103784
+      }
+    ]
+  },
+  "/assets/Untitled-design-19-c2bcfd4a5d44.webp": {
+    "width": 1920,
+    "height": 739,
+    "originalBytes": 350862,
+    "variants": [
+      {
+        "local": "/assets/perf-c5e8259d6374a408-320.webp",
+        "width": 320,
+        "bytes": 10516
+      },
+      {
+        "local": "/assets/perf-1b1bf857cd56aa8c-640.webp",
+        "width": 640,
+        "bytes": 39532
+      },
+      {
+        "local": "/assets/perf-6f9546d1ab1f8c8d-960.webp",
+        "width": 960,
+        "bytes": 85114
+      },
+      {
+        "local": "/assets/perf-63bbe4a825ae4d2b-1440.webp",
+        "width": 1440,
+        "bytes": 159804
+      },
+      {
+        "local": "/assets/perf-a7162fcee6117905-1920.webp",
+        "width": 1920,
+        "bytes": 309232
+      }
+    ]
+  },
+  "/assets/Untitled-design-2-1-374x226-e9a638be2e92.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 191577,
+    "variants": [
+      {
+        "local": "/assets/perf-3498d7a1939aa62a-320.webp",
+        "width": 320,
+        "bytes": 13042
+      },
+      {
+        "local": "/assets/perf-13fdc2da8ad75ca7-374.webp",
+        "width": 374,
+        "bytes": 18150
+      }
+    ]
+  },
+  "/assets/Untitled-design-2-1-940170629a48.png": {
+    "width": 2000,
+    "height": 1100,
+    "originalBytes": 5334280,
+    "variants": [
+      {
+        "local": "/assets/perf-de035e398cbfe203-320.webp",
+        "width": 320,
+        "bytes": 12746
+      },
+      {
+        "local": "/assets/perf-fb720fb8e0eae6ed-640.webp",
+        "width": 640,
+        "bytes": 47488
+      },
+      {
+        "local": "/assets/perf-72b270785095baf5-960.webp",
+        "width": 960,
+        "bytes": 98446
+      },
+      {
+        "local": "/assets/perf-8a21fb52bcc24c6d-1440.webp",
+        "width": 1440,
+        "bytes": 203096
+      },
+      {
+        "local": "/assets/perf-c570feee92829231-1920.webp",
+        "width": 1920,
+        "bytes": 314384
+      }
+    ]
+  },
+  "/assets/Untitled-design-2-1-990x490-04c8fb2fdb5e.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 1001603,
+    "variants": [
+      {
+        "local": "/assets/perf-01337a281ea559a1-320.webp",
+        "width": 320,
+        "bytes": 11376
+      },
+      {
+        "local": "/assets/perf-d65f9d056ecb62f5-640.webp",
+        "width": 640,
+        "bytes": 39330
+      },
+      {
+        "local": "/assets/perf-f04fd293d1385b5f-960.webp",
+        "width": 960,
+        "bytes": 77324
+      },
+      {
+        "local": "/assets/perf-a006a0deab958523-990.webp",
+        "width": 990,
+        "bytes": 84610
+      }
+    ]
+  },
+  "/assets/Untitled-design-2-8b7b054195cb.png": {
+    "width": 126,
+    "height": 126,
+    "originalBytes": 10776,
+    "variants": []
+  },
+  "/assets/Untitled-design-21-1-374x226-ff39c0061639.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 186132,
+    "variants": [
+      {
+        "local": "/assets/perf-714d732736bb09a5-320.webp",
+        "width": 320,
+        "bytes": 16572
+      },
+      {
+        "local": "/assets/perf-c722bcff5599192f-374.webp",
+        "width": 374,
+        "bytes": 22070
+      }
+    ]
+  },
+  "/assets/Untitled-design-21-1-600x810-0d1abb01d294.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 825483,
+    "variants": [
+      {
+        "local": "/assets/perf-111c365123bf90fd-320.webp",
+        "width": 320,
+        "bytes": 30072
+      },
+      {
+        "local": "/assets/perf-c15639715651fd4b-600.webp",
+        "width": 600,
+        "bytes": 77954
+      }
+    ]
+  },
+  "/assets/Untitled-design-21-1-990x490-a075b0a9df07.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 938156,
+    "variants": [
+      {
+        "local": "/assets/perf-b49f35f6644d1b8f-320.webp",
+        "width": 320,
+        "bytes": 15510
+      },
+      {
+        "local": "/assets/perf-769d55a5e64a07c6-640.webp",
+        "width": 640,
+        "bytes": 48296
+      },
+      {
+        "local": "/assets/perf-c118402ec1afa132-960.webp",
+        "width": 960,
+        "bytes": 87814
+      },
+      {
+        "local": "/assets/perf-2d6e6d3e27207daa-990.webp",
+        "width": 990,
+        "bytes": 94254
+      }
+    ]
+  },
+  "/assets/Untitled-design-21-1-fd7124e72aa5.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 3492111,
+    "variants": [
+      {
+        "local": "/assets/perf-6746a116b60ed4c4-320.webp",
+        "width": 320,
+        "bytes": 18174
+      },
+      {
+        "local": "/assets/perf-62118a34261b0318-640.webp",
+        "width": 640,
+        "bytes": 61072
+      },
+      {
+        "local": "/assets/perf-5c514f0a93168a07-960.webp",
+        "width": 960,
+        "bytes": 117376
+      },
+      {
+        "local": "/assets/perf-f67fc84feb3b793d-1440.webp",
+        "width": 1440,
+        "bytes": 211772
+      },
+      {
+        "local": "/assets/perf-852a7801c5d6dcbb-1920.webp",
+        "width": 1920,
+        "bytes": 297402
+      }
+    ]
+  },
+  "/assets/Untitled-design-22-600x810-4abf77c7f460.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 1081326,
+    "variants": [
+      {
+        "local": "/assets/perf-73bd3f728327988c-320.webp",
+        "width": 320,
+        "bytes": 41868
+      },
+      {
+        "local": "/assets/perf-6c3c2ab49abab5da-600.webp",
+        "width": 600,
+        "bytes": 118286
+      }
+    ]
+  },
+  "/assets/Untitled-design-23-600x810-c1778533e823.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 830437,
+    "variants": [
+      {
+        "local": "/assets/perf-01f95bd82cbfa6df-320.webp",
+        "width": 320,
+        "bytes": 26500
+      },
+      {
+        "local": "/assets/perf-174bdd3b6baea6de-600.webp",
+        "width": 600,
+        "bytes": 62786
+      }
+    ]
+  },
+  "/assets/Untitled-design-24-600x810-4dcea2ae81df.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 757414,
+    "variants": [
+      {
+        "local": "/assets/perf-3861c9301474cc8e-320.webp",
+        "width": 320,
+        "bytes": 25450
+      },
+      {
+        "local": "/assets/perf-e0b1b6a923dbab7f-600.webp",
+        "width": 600,
+        "bytes": 53638
+      }
+    ]
+  },
+  "/assets/Untitled-design-25-600x810-e959dd1555a9.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 675925,
+    "variants": [
+      {
+        "local": "/assets/perf-14b87f82a571b43c-320.webp",
+        "width": 320,
+        "bytes": 20534
+      },
+      {
+        "local": "/assets/perf-4b9bb1647a3158bd-600.webp",
+        "width": 600,
+        "bytes": 45930
+      }
+    ]
+  },
+  "/assets/Untitled-design-26-600x810-3eb3455a86c0.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 754368,
+    "variants": [
+      {
+        "local": "/assets/perf-73eafe37d54a74bc-320.webp",
+        "width": 320,
+        "bytes": 26368
+      },
+      {
+        "local": "/assets/perf-93c89767a888ff97-600.webp",
+        "width": 600,
+        "bytes": 66858
+      }
+    ]
+  },
+  "/assets/Untitled-design-27-374x226-900c4c7cfdce.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 208809,
+    "variants": [
+      {
+        "local": "/assets/perf-16a74079fbf9fe4c-320.webp",
+        "width": 320,
+        "bytes": 17760
+      },
+      {
+        "local": "/assets/perf-a6ea7f54590265ec-374.webp",
+        "width": 374,
+        "bytes": 24348
+      }
+    ]
+  },
+  "/assets/Untitled-design-27-600x810-e289da42ae5a.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 869346,
+    "variants": [
+      {
+        "local": "/assets/perf-52f142b5a730ed67-320.webp",
+        "width": 320,
+        "bytes": 33386
+      },
+      {
+        "local": "/assets/perf-8a3623bbd49ee6a2-600.webp",
+        "width": 600,
+        "bytes": 70628
+      }
+    ]
+  },
+  "/assets/Untitled-design-27-6968b6ee39f0.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 3314471,
+    "variants": [
+      {
+        "local": "/assets/perf-de475e69811a9606-320.webp",
+        "width": 320,
+        "bytes": 20204
+      },
+      {
+        "local": "/assets/perf-49f81375e84ed100-640.webp",
+        "width": 640,
+        "bytes": 64446
+      },
+      {
+        "local": "/assets/perf-55be8c0e8456199e-960.webp",
+        "width": 960,
+        "bytes": 108162
+      },
+      {
+        "local": "/assets/perf-eb82b7277dd9774a-1440.webp",
+        "width": 1440,
+        "bytes": 170978
+      },
+      {
+        "local": "/assets/perf-d2df9d4e535519fd-1920.webp",
+        "width": 1920,
+        "bytes": 233290
+      }
+    ]
+  },
+  "/assets/Untitled-design-27-990x490-2fd56dc276fc.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 960351,
+    "variants": [
+      {
+        "local": "/assets/perf-016318672467b744-320.webp",
+        "width": 320,
+        "bytes": 16244
+      },
+      {
+        "local": "/assets/perf-197401fd7dff0384-640.webp",
+        "width": 640,
+        "bytes": 49402
+      },
+      {
+        "local": "/assets/perf-e2dd5fa0bbd1cade-960.webp",
+        "width": 960,
+        "bytes": 80480
+      },
+      {
+        "local": "/assets/perf-d2fd392c23d6cf44-990.webp",
+        "width": 990,
+        "bytes": 83854
+      }
+    ]
+  },
+  "/assets/Untitled-design-28-600x810-3e2aaa672cce.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 630923,
+    "variants": [
+      {
+        "local": "/assets/perf-afe496adc7c834bf-320.webp",
+        "width": 320,
+        "bytes": 18728
+      },
+      {
+        "local": "/assets/perf-adf2432778e6d9cb-600.webp",
+        "width": 600,
+        "bytes": 45388
+      }
+    ]
+  },
+  "/assets/Untitled-design-29-374x226-aacdc4a4acd4.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 129291,
+    "variants": [
+      {
+        "local": "/assets/perf-65febe70a45d6465-320.webp",
+        "width": 320,
+        "bytes": 8158
+      },
+      {
+        "local": "/assets/perf-c4654d6d42ab76e6-374.webp",
+        "width": 374,
+        "bytes": 11126
+      }
+    ]
+  },
+  "/assets/Untitled-design-29-48c6544a27bb.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 2429355,
+    "variants": [
+      {
+        "local": "/assets/perf-d8604ec14d4565a0-320.webp",
+        "width": 320,
+        "bytes": 8522
+      },
+      {
+        "local": "/assets/perf-d078306ba7047212-640.webp",
+        "width": 640,
+        "bytes": 31912
+      },
+      {
+        "local": "/assets/perf-5bb304d790f7f021-960.webp",
+        "width": 960,
+        "bytes": 66182
+      },
+      {
+        "local": "/assets/perf-39c1ab01027dd6b9-1440.webp",
+        "width": 1440,
+        "bytes": 130492
+      },
+      {
+        "local": "/assets/perf-3c52b4814e7f72a4-1920.webp",
+        "width": 1920,
+        "bytes": 197342
+      }
+    ]
+  },
+  "/assets/Untitled-design-3-1-2eb629df676f.png": {
+    "width": 2000,
+    "height": 1100,
+    "originalBytes": 4833952,
+    "variants": [
+      {
+        "local": "/assets/perf-f8a87fabc08a879a-320.webp",
+        "width": 320,
+        "bytes": 13266
+      },
+      {
+        "local": "/assets/perf-b4a81b2bc16ea091-640.webp",
+        "width": 640,
+        "bytes": 52750
+      },
+      {
+        "local": "/assets/perf-5f6440dc375319a5-960.webp",
+        "width": 960,
+        "bytes": 116070
+      },
+      {
+        "local": "/assets/perf-a70b3d6198b73b11-1440.webp",
+        "width": 1440,
+        "bytes": 244070
+      },
+      {
+        "local": "/assets/perf-f62a9eff34221a49-1920.webp",
+        "width": 1920,
+        "bytes": 387838
+      }
+    ]
+  },
+  "/assets/Untitled-design-3-1-374x226-82de1f3c3f35.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 187752,
+    "variants": [
+      {
+        "local": "/assets/perf-13d8ebf921c5eadd-320.webp",
+        "width": 320,
+        "bytes": 14088
+      },
+      {
+        "local": "/assets/perf-ca95d00b17b2994e-374.webp",
+        "width": 374,
+        "bytes": 20130
+      }
+    ]
+  },
+  "/assets/Untitled-design-3-1-990x490-00acdc5dc705.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 1038577,
+    "variants": [
+      {
+        "local": "/assets/perf-8c47bfcd6f5acfda-320.webp",
+        "width": 320,
+        "bytes": 12950
+      },
+      {
+        "local": "/assets/perf-1720476f265343d6-640.webp",
+        "width": 640,
+        "bytes": 48032
+      },
+      {
+        "local": "/assets/perf-10c180e3b537123c-960.webp",
+        "width": 960,
+        "bytes": 99758
+      },
+      {
+        "local": "/assets/perf-c6efc373d0ef6793-990.webp",
+        "width": 990,
+        "bytes": 108920
+      }
+    ]
+  },
+  "/assets/Untitled-design-3-a8ab8153f99e.webp": {
+    "width": 1920,
+    "height": 739,
+    "originalBytes": 279430,
+    "variants": [
+      {
+        "local": "/assets/perf-93a48915d0088996-320.webp",
+        "width": 320,
+        "bytes": 10656
+      },
+      {
+        "local": "/assets/perf-972683873281d7ea-640.webp",
+        "width": 640,
+        "bytes": 36638
+      },
+      {
+        "local": "/assets/perf-5cca5e153293bd97-960.webp",
+        "width": 960,
+        "bytes": 75310
+      },
+      {
+        "local": "/assets/perf-9232b2efdfe05184-1440.webp",
+        "width": 1440,
+        "bytes": 132026
+      },
+      {
+        "local": "/assets/perf-ee4e1d82d830c8f1-1920.webp",
+        "width": 1920,
+        "bytes": 243794
+      }
+    ]
+  },
+  "/assets/Untitled-design-30-600x810-ea6d25a32217.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 1072742,
+    "variants": [
+      {
+        "local": "/assets/perf-fdef1c38d3eb9205-320.webp",
+        "width": 320,
+        "bytes": 40004
+      },
+      {
+        "local": "/assets/perf-409aec7c6ccc7537-600.webp",
+        "width": 600,
+        "bytes": 116798
+      }
+    ]
+  },
+  "/assets/Untitled-design-31-1-500x500-f9f5d7c1162b.webp": {
+    "width": 500,
+    "height": 500,
+    "originalBytes": 57134,
+    "variants": [
+      {
+        "local": "/assets/perf-981827716c59e9dd-320.webp",
+        "width": 320,
+        "bytes": 23226
+      },
+      {
+        "local": "/assets/perf-8a5c00324601af7f-500.webp",
+        "width": 500,
+        "bytes": 45538
+      }
+    ]
+  },
+  "/assets/Untitled-design-31-1-e812ceda6747.webp": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 217072,
+    "variants": [
+      {
+        "local": "/assets/perf-2cd6893651bb53a3-320.webp",
+        "width": 320,
+        "bytes": 20512
+      },
+      {
+        "local": "/assets/perf-58e9979751e7bf99-640.webp",
+        "width": 640,
+        "bytes": 51928
+      },
+      {
+        "local": "/assets/perf-3ad8c8fc684ca426-960.webp",
+        "width": 960,
+        "bytes": 82234
+      },
+      {
+        "local": "/assets/perf-6c82492298d13846-1440.webp",
+        "width": 1440,
+        "bytes": 125444
+      },
+      {
+        "local": "/assets/perf-7ec8146f34ad258d-1920.webp",
+        "width": 1920,
+        "bytes": 168710
+      }
+    ]
+  },
+  "/assets/Untitled-design-31-600x810-0c088ccf869f.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 802654,
+    "variants": [
+      {
+        "local": "/assets/perf-5369edb168216da0-320.webp",
+        "width": 320,
+        "bytes": 29370
+      },
+      {
+        "local": "/assets/perf-64d9570d4df9dacf-600.webp",
+        "width": 600,
+        "bytes": 57482
+      }
+    ]
+  },
+  "/assets/Untitled-design-32-600x810-fecc8aa84708.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 690887,
+    "variants": [
+      {
+        "local": "/assets/perf-48a3fabd87c4dae9-320.webp",
+        "width": 320,
+        "bytes": 21874
+      },
+      {
+        "local": "/assets/perf-8f8bf42d8fa44937-600.webp",
+        "width": 600,
+        "bytes": 49422
+      }
+    ]
+  },
+  "/assets/Untitled-design-33-7d9a590b6b12.png": {
+    "width": 43,
+    "height": 44,
+    "originalBytes": 4058,
+    "variants": []
+  },
+  "/assets/Untitled-design-34-4386309d9409.png": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 2560642,
+    "variants": [
+      {
+        "local": "/assets/perf-adbfb156e0441900-320.webp",
+        "width": 320,
+        "bytes": 13758
+      },
+      {
+        "local": "/assets/perf-ce28a38816f98f17-640.webp",
+        "width": 640,
+        "bytes": 41514
+      },
+      {
+        "local": "/assets/perf-6a1985fd91c797fe-960.webp",
+        "width": 960,
+        "bytes": 69700
+      },
+      {
+        "local": "/assets/perf-2fb9ac2bc67d3916-1440.webp",
+        "width": 1440,
+        "bytes": 111106
+      },
+      {
+        "local": "/assets/perf-fe9577e8e2cce45d-1920.webp",
+        "width": 1920,
+        "bytes": 152478
+      }
+    ]
+  },
+  "/assets/Untitled-design-36-db23c79e3558.png": {
+    "width": 160,
+    "height": 160,
+    "originalBytes": 14735,
+    "variants": []
+  },
+  "/assets/Untitled-design-37-600x810-c0de356ab989.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 663389,
+    "variants": [
+      {
+        "local": "/assets/perf-63c501acdf8786fd-320.webp",
+        "width": 320,
+        "bytes": 18720
+      },
+      {
+        "local": "/assets/perf-8ee537fd4a0bce52-600.webp",
+        "width": 600,
+        "bytes": 38812
+      }
+    ]
+  },
+  "/assets/Untitled-design-38-374x226-00649e59967f.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 188338,
+    "variants": [
+      {
+        "local": "/assets/perf-0f19ec9869b94f00-320.webp",
+        "width": 320,
+        "bytes": 15640
+      },
+      {
+        "local": "/assets/perf-07bf5f63a5f5542d-374.webp",
+        "width": 374,
+        "bytes": 21742
+      }
+    ]
+  },
+  "/assets/Untitled-design-38-990x490-24984a982e54.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 790338,
+    "variants": [
+      {
+        "local": "/assets/perf-c778bb564367c617-320.webp",
+        "width": 320,
+        "bytes": 13800
+      },
+      {
+        "local": "/assets/perf-785cd394562f5401-640.webp",
+        "width": 640,
+        "bytes": 41156
+      },
+      {
+        "local": "/assets/perf-357b7e58928268a9-960.webp",
+        "width": 960,
+        "bytes": 69064
+      },
+      {
+        "local": "/assets/perf-d5b5edc71bdcad58-990.webp",
+        "width": 990,
+        "bytes": 72710
+      }
+    ]
+  },
+  "/assets/Untitled-design-38-dd44e6adcbcc.png": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 6188212,
+    "variants": [
+      {
+        "local": "/assets/perf-3e899c78500ac8bc-320.webp",
+        "width": 320,
+        "bytes": 20526
+      },
+      {
+        "local": "/assets/perf-82b7d9f501d40681-640.webp",
+        "width": 640,
+        "bytes": 65392
+      },
+      {
+        "local": "/assets/perf-185c6c455617989e-960.webp",
+        "width": 960,
+        "bytes": 116024
+      },
+      {
+        "local": "/assets/perf-4672d0e97f3f22d0-1440.webp",
+        "width": 1440,
+        "bytes": 184398
+      },
+      {
+        "local": "/assets/perf-733ae0d46b0c1b8a-1920.webp",
+        "width": 1920,
+        "bytes": 250162
+      }
+    ]
+  },
+  "/assets/Untitled-design-4-1-23a1e18a7981.png": {
+    "width": 2000,
+    "height": 1100,
+    "originalBytes": 4745738,
+    "variants": [
+      {
+        "local": "/assets/perf-43cd1a6ddea74c37-320.webp",
+        "width": 320,
+        "bytes": 12464
+      },
+      {
+        "local": "/assets/perf-d83b60328e50ef8b-640.webp",
+        "width": 640,
+        "bytes": 44658
+      },
+      {
+        "local": "/assets/perf-357600a85230d294-960.webp",
+        "width": 960,
+        "bytes": 88174
+      },
+      {
+        "local": "/assets/perf-a925545ded36acd7-1440.webp",
+        "width": 1440,
+        "bytes": 156720
+      },
+      {
+        "local": "/assets/perf-c9e4ff37082b3fe2-1920.webp",
+        "width": 1920,
+        "bytes": 224470
+      }
+    ]
+  },
+  "/assets/Untitled-design-4-1-374x226-2b37203b71a9.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 179116,
+    "variants": [
+      {
+        "local": "/assets/perf-083b86ee6b1f5eb0-320.webp",
+        "width": 320,
+        "bytes": 12934
+      },
+      {
+        "local": "/assets/perf-e076958749440200-374.webp",
+        "width": 374,
+        "bytes": 17746
+      }
+    ]
+  },
+  "/assets/Untitled-design-4-1-990x490-a113c48d4a8e.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 925588,
+    "variants": [
+      {
+        "local": "/assets/perf-31866bbdf473bd79-320.webp",
+        "width": 320,
+        "bytes": 11940
+      },
+      {
+        "local": "/assets/perf-dff2e07d45d8ec3b-640.webp",
+        "width": 640,
+        "bytes": 39916
+      },
+      {
+        "local": "/assets/perf-d858ba14df3540ae-960.webp",
+        "width": 960,
+        "bytes": 75130
+      },
+      {
+        "local": "/assets/perf-d090a9c8420e7897-990.webp",
+        "width": 990,
+        "bytes": 79876
+      }
+    ]
+  },
+  "/assets/Untitled-design-5-1-374x226-c70ef93debbc.png": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 185411,
+    "variants": [
+      {
+        "local": "/assets/perf-ef909d7aa69d66d2-320.webp",
+        "width": 320,
+        "bytes": 12396
+      },
+      {
+        "local": "/assets/perf-aa107dd335cb8b94-374.webp",
+        "width": 374,
+        "bytes": 17170
+      }
+    ]
+  },
+  "/assets/Untitled-design-5-1-4495c6a89863.png": {
+    "width": 2000,
+    "height": 1100,
+    "originalBytes": 4960401,
+    "variants": [
+      {
+        "local": "/assets/perf-992e19c35afb54d3-320.webp",
+        "width": 320,
+        "bytes": 11558
+      },
+      {
+        "local": "/assets/perf-0d56054d61157077-640.webp",
+        "width": 640,
+        "bytes": 43548
+      },
+      {
+        "local": "/assets/perf-a04848730f18226f-960.webp",
+        "width": 960,
+        "bytes": 92872
+      },
+      {
+        "local": "/assets/perf-e76a890df04548fe-1440.webp",
+        "width": 1440,
+        "bytes": 180948
+      },
+      {
+        "local": "/assets/perf-bd85803bedcb5727-1920.webp",
+        "width": 1920,
+        "bytes": 261006
+      }
+    ]
+  },
+  "/assets/Untitled-design-5-1-990x490-b45a38966d55.png": {
+    "width": 990,
+    "height": 490,
+    "originalBytes": 975228,
+    "variants": [
+      {
+        "local": "/assets/perf-f935dfea6e6b071d-320.webp",
+        "width": 320,
+        "bytes": 10658
+      },
+      {
+        "local": "/assets/perf-bb4a99d3acc0c285-640.webp",
+        "width": 640,
+        "bytes": 37854
+      },
+      {
+        "local": "/assets/perf-abd5f57e835ae90f-960.webp",
+        "width": 960,
+        "bytes": 74402
+      },
+      {
+        "local": "/assets/perf-5887b99a9dccb97e-990.webp",
+        "width": 990,
+        "bytes": 81180
+      }
+    ]
+  },
+  "/assets/Untitled-design-6-1-600x810-f5f239c8e11c.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 1020809,
+    "variants": [
+      {
+        "local": "/assets/perf-2741bb8ae660cac5-320.webp",
+        "width": 320,
+        "bytes": 35058
+      },
+      {
+        "local": "/assets/perf-8409076e4cdf9383-600.webp",
+        "width": 600,
+        "bytes": 100840
+      }
+    ]
+  },
+  "/assets/Untitled-design-6-4e2d585c2050.png": {
+    "width": 550,
+    "height": 200,
+    "originalBytes": 30380,
+    "variants": [
+      {
+        "local": "/assets/perf-5cd0877858bfb3c0-320.webp",
+        "width": 320,
+        "bytes": 7004
+      },
+      {
+        "local": "/assets/perf-63fc4d69d206c694-550.webp",
+        "width": 550,
+        "bytes": 13502
+      }
+    ]
+  },
+  "/assets/Untitled-design-7-1-600x810-7c95a5e7bf71.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 1067219,
+    "variants": [
+      {
+        "local": "/assets/perf-e3cefaeba811d4e1-320.webp",
+        "width": 320,
+        "bytes": 40736
+      },
+      {
+        "local": "/assets/perf-a58adee1eab9b773-600.webp",
+        "width": 600,
+        "bytes": 110146
+      }
+    ]
+  },
+  "/assets/Untitled-design-8-1-600x810-f7df59fded6e.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 1085752,
+    "variants": [
+      {
+        "local": "/assets/perf-755d8c33b8490c58-320.webp",
+        "width": 320,
+        "bytes": 38776
+      },
+      {
+        "local": "/assets/perf-4997c2ecd49bbb08-600.webp",
+        "width": 600,
+        "bytes": 111610
+      }
+    ]
+  },
+  "/assets/Untitled-design-9-1-600x810-5f47e9a9cc3e.png": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 1025336,
+    "variants": [
+      {
+        "local": "/assets/perf-f24e5e11b5ba2194-320.webp",
+        "width": 320,
+        "bytes": 40940
+      },
+      {
+        "local": "/assets/perf-6b9b59944c668fae-600.webp",
+        "width": 600,
+        "bytes": 97258
+      }
+    ]
+  },
+  "/assets/WhatsApp-Image-2026-05-21-at-13-04-35-1-600x810-77358e23c9f7.jpeg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 66175,
+    "variants": [
+      {
+        "local": "/assets/perf-5b1619b9c7bb3cc7-320.webp",
+        "width": 320,
+        "bytes": 13284
+      },
+      {
+        "local": "/assets/perf-4158fe37765b5384-600.webp",
+        "width": 600,
+        "bytes": 33950
+      }
+    ]
+  },
+  "/assets/WhatsApp-Image-2026-05-21-at-13-04-35-2-600x810-75394d2dd718.jpeg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 63372,
+    "variants": [
+      {
+        "local": "/assets/perf-6e8a71262e0b51cc-320.webp",
+        "width": 320,
+        "bytes": 12356
+      },
+      {
+        "local": "/assets/perf-7ff70b08727905fb-600.webp",
+        "width": 600,
+        "bytes": 31598
+      }
+    ]
+  },
+  "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-4-600x810-8400fcd25554.jpeg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 47726,
+    "variants": [
+      {
+        "local": "/assets/perf-eaefd76a6052181a-320.webp",
+        "width": 320,
+        "bytes": 8460
+      },
+      {
+        "local": "/assets/perf-ab90fb2c285582dc-600.webp",
+        "width": 600,
+        "bytes": 20150
+      }
+    ]
+  },
+  "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-6-600x810-831584e3004f.jpeg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 41730,
+    "variants": [
+      {
+        "local": "/assets/perf-54255a401243c9c0-320.webp",
+        "width": 320,
+        "bytes": 7036
+      },
+      {
+        "local": "/assets/perf-fa6d19aad26593fc-600.webp",
+        "width": 600,
+        "bytes": 15722
+      }
+    ]
+  },
+  "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-600x810-6bdf46b00a9d.jpeg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 35944,
+    "variants": [
+      {
+        "local": "/assets/perf-f6992743ad6dca52-320.webp",
+        "width": 320,
+        "bytes": 5146
+      },
+      {
+        "local": "/assets/perf-dde6cf48c4b7dbb0-600.webp",
+        "width": 600,
+        "bytes": 12314
+      }
+    ]
+  },
+  "/assets/WhatsApp-Image-2026-05-29-at-13-14-11-7-600x810-9b9c716941d9.jpeg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 50926,
+    "variants": [
+      {
+        "local": "/assets/perf-df70b3a529ce009c-320.webp",
+        "width": 320,
+        "bytes": 9380
+      },
+      {
+        "local": "/assets/perf-943eb1ce588be499-600.webp",
+        "width": 600,
+        "bytes": 21754
+      }
+    ]
+  },
+  "/assets/ancient-ruins-600x810-da3cc0b60dad.jpg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 77000,
+    "variants": [
+      {
+        "local": "/assets/perf-e5b171817aa391da-320.webp",
+        "width": 320,
+        "bytes": 19288
+      },
+      {
+        "local": "/assets/perf-06a5615730b56519-600.webp",
+        "width": 600,
+        "bytes": 42228
+      }
+    ]
+  },
+  "/assets/breadcrumb-b25106684bbe.jpg": {
+    "width": 1920,
+    "height": 441,
+    "originalBytes": 297752,
+    "variants": [
+      {
+        "local": "/assets/perf-1050a04ee09594e6-320.webp",
+        "width": 320,
+        "bytes": 5230
+      },
+      {
+        "local": "/assets/perf-d14a8c7e37f57af9-640.webp",
+        "width": 640,
+        "bytes": 19336
+      },
+      {
+        "local": "/assets/perf-de9284cd03e8c2b2-960.webp",
+        "width": 960,
+        "bytes": 42820
+      },
+      {
+        "local": "/assets/perf-d986b970eb0e647d-1440.webp",
+        "width": 1440,
+        "bytes": 91276
+      },
+      {
+        "local": "/assets/perf-67d7207374620b6d-1920.webp",
+        "width": 1920,
+        "bytes": 148500
+      }
+    ]
+  },
+  "/assets/castle-albania-500x500-2b6010d97306.webp": {
+    "width": 500,
+    "height": 500,
+    "originalBytes": 122512,
+    "variants": [
+      {
+        "local": "/assets/perf-6ce76de4a96b427e-320.webp",
+        "width": 320,
+        "bytes": 34890
+      },
+      {
+        "local": "/assets/perf-d4103fd28bd2850f-500.webp",
+        "width": 500,
+        "bytes": 96412
+      }
+    ]
+  },
+  "/assets/castle-albania-e3c079c18f28.webp": {
+    "width": 2000,
+    "height": 1500,
+    "originalBytes": 1777190,
+    "variants": [
+      {
+        "local": "/assets/perf-1c567a5b1930f721-320.webp",
+        "width": 320,
+        "bytes": 28962
+      },
+      {
+        "local": "/assets/perf-6c32423e27b88d0c-640.webp",
+        "width": 640,
+        "bytes": 115930
+      },
+      {
+        "local": "/assets/perf-af837da463b42c2d-960.webp",
+        "width": 960,
+        "bytes": 238688
+      },
+      {
+        "local": "/assets/perf-ee33ea1cae3d826f-1440.webp",
+        "width": 1440,
+        "bytes": 444274
+      },
+      {
+        "local": "/assets/perf-a0d018b4d4f15870-1920.webp",
+        "width": 1920,
+        "bytes": 640502
+      }
+    ]
+  },
+  "/assets/chose-shape-d372eb605c65.png": {
+    "width": 122,
+    "height": 122,
+    "originalBytes": 2163,
+    "variants": []
+  },
+  "/assets/city-sightseeing-600x810-835f7373b9a6.jpg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 85698,
+    "variants": [
+      {
+        "local": "/assets/perf-ad3668d91b13d53a-320.webp",
+        "width": 320,
+        "bytes": 21864
+      },
+      {
+        "local": "/assets/perf-3e149f682c4e6a57-600.webp",
+        "width": 600,
+        "bytes": 51342
+      }
+    ]
+  },
+  "/assets/fine-dining-374x226-0f3fc2a878d5.jpg": {
+    "width": 374,
+    "height": 226,
+    "originalBytes": 25871,
+    "variants": [
+      {
+        "local": "/assets/perf-26b7d1ff5d59ebe2-320.webp",
+        "width": 320,
+        "bytes": 13566
+      },
+      {
+        "local": "/assets/perf-4002166348a33b0a-374.webp",
+        "width": 374,
+        "bytes": 18006
+      }
+    ]
+  },
+  "/assets/fine-dining-600x810-c3cb9da8fbb7.jpg": {
+    "width": 600,
+    "height": 810,
+    "originalBytes": 99570,
+    "variants": [
+      {
+        "local": "/assets/perf-68f8e0371b7649aa-320.webp",
+        "width": 320,
+        "bytes": 23172
+      },
+      {
+        "local": "/assets/perf-76f71baea8a7dc93-600.webp",
+        "width": 600,
+        "bytes": 61044
+      }
+    ]
+  },
+  "/assets/fine-dining-ea4ff3333a39.jpg": {
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 326639,
+    "variants": [
+      {
+        "local": "/assets/perf-a83259de3df39b0c-320.webp",
+        "width": 320,
+        "bytes": 15186
+      },
+      {
+        "local": "/assets/perf-a62ca817517f66b1-640.webp",
+        "width": 640,
+        "bytes": 45118
+      },
+      {
+        "local": "/assets/perf-607f04c25d183eea-960.webp",
+        "width": 960,
+        "bytes": 89704
+      },
+      {
+        "local": "/assets/perf-5359a8cd3bd6d51e-1440.webp",
+        "width": 1440,
+        "bytes": 161872
+      },
+      {
+        "local": "/assets/perf-18b0a86d340ed561-1920.webp",
+        "width": 1920,
+        "bytes": 235994
+      }
+    ]
+  },
+  "/assets/footer-bg-01-2dce4ce39c72.jpg": {
+    "width": 1920,
+    "height": 735,
+    "originalBytes": 14157,
+    "variants": []
+  },
+  "/assets/h2-test-avatar-01-973481e6fc74.png": {
+    "width": 50,
+    "height": 50,
+    "originalBytes": 2846,
+    "variants": []
+  },
+  "/assets/h2-test-avatar-02-684e6d9532b1.png": {
+    "width": 50,
+    "height": 50,
+    "originalBytes": 2455,
+    "variants": []
+  },
+  "/assets/h2-test-avatar-03-0756ffea547e.png": {
+    "width": 51,
+    "height": 50,
+    "originalBytes": 2540,
+    "variants": []
+  },
+  "/assets/h3-chose-shape-2-8d036fb26db5.png": {
+    "width": 278,
+    "height": 485,
+    "originalBytes": 7965,
+    "variants": []
+  },
+  "/assets/h3-image-section-banner-ee1aae7fc2d5.png": {
+    "width": 1920,
+    "height": 899,
+    "originalBytes": 689981,
+    "variants": [
+      {
+        "local": "/assets/perf-6762ffa5d29aa936-320.webp",
+        "width": 320,
+        "bytes": 6172
+      },
+      {
+        "local": "/assets/perf-87f444b46f401271-640.webp",
+        "width": 640,
+        "bytes": 25102
+      },
+      {
+        "local": "/assets/perf-c06964c00c33a829-960.webp",
+        "width": 960,
+        "bytes": 54680
+      },
+      {
+        "local": "/assets/perf-cf5c722f522e3ce3-1440.webp",
+        "width": 1440,
+        "bytes": 110282
+      },
+      {
+        "local": "/assets/perf-f75e4d46b1d4c8b8-1920.webp",
+        "width": 1920,
+        "bytes": 186576
+      }
+    ]
+  },
+  "/assets/h3-trip-shape-1-acd74164fc58.png": {
+    "width": 362,
+    "height": 203,
+    "originalBytes": 2068,
+    "variants": []
+  },
+  "/assets/h3-video-thumb-ca48244afae9.jpg": {
+    "width": 674,
+    "height": 280,
+    "originalBytes": 121466,
+    "variants": [
+      {
+        "local": "/assets/perf-d4e142257a9bb090-320.webp",
+        "width": 320,
+        "bytes": 13356
+      },
+      {
+        "local": "/assets/perf-521d2c7b2dc7a222-640.webp",
+        "width": 640,
+        "bytes": 43606
+      },
+      {
+        "local": "/assets/perf-2e9517fc6fc4f437-674.webp",
+        "width": 674,
+        "bytes": 49326
+      }
+    ]
+  },
+  "/assets/h4-slider-logo-shape-2-d33c4c858361.png": {
+    "width": 192,
+    "height": 183,
+    "originalBytes": 13314,
+    "variants": []
+  },
+  "/assets/h6-banner-4-43ae60d887a6.png": {
+    "width": 1920,
+    "height": 1161,
+    "originalBytes": 629549,
+    "variants": [
+      {
+        "local": "/assets/perf-0251f03a85f8e08b-320.webp",
+        "width": 320,
+        "bytes": 20210
+      },
+      {
+        "local": "/assets/perf-8fcff1f4e027b986-640.webp",
+        "width": 640,
+        "bytes": 83616
+      },
+      {
+        "local": "/assets/perf-1d44dc9c8d9a68bb-960.webp",
+        "width": 960,
+        "bytes": 196538
+      },
+      {
+        "local": "/assets/perf-c9d879622372dc78-1440.webp",
+        "width": 1440,
+        "bytes": 466932
+      },
+      {
+        "local": "/assets/perf-5b2be651532e0827-1920.webp",
+        "width": 1920,
+        "bytes": 678272
+      }
+    ]
+  },
+  "/assets/header-bottom-1a33f7d1a0d6.png": {
+    "width": 44,
+    "height": 41,
+    "originalBytes": 406,
+    "variants": []
+  },
+  "/assets/header-top-206084a0b9e9.png": {
+    "width": 215,
+    "height": 107,
+    "originalBytes": 595,
+    "variants": []
+  },
+  "/assets/inner-about-iconbox-shape-0f4ce741dec3.png": {
+    "width": 241,
+    "height": 144,
+    "originalBytes": 5169,
+    "variants": []
+  },
+  "/assets/luxury-private-transfers--1e0d5c1280fa.jpg": {
+    "width": 1000,
+    "height": 750,
+    "originalBytes": 230841,
+    "variants": [
+      {
+        "local": "/assets/perf-891682c890c269b7-320.webp",
+        "width": 320,
+        "bytes": 16768
+      },
+      {
+        "local": "/assets/perf-fe392bdac8148adf-640.webp",
+        "width": 640,
+        "bytes": 45516
+      },
+      {
+        "local": "/assets/perf-de1c5f55fcead94c-960.webp",
+        "width": 960,
+        "bytes": 75594
+      },
+      {
+        "local": "/assets/perf-f146245a0a8fe507-1000.webp",
+        "width": 1000,
+        "bytes": 81552
+      }
+    ]
+  },
+  "/assets/owl-video-play-08caca90dbdc.png": {
+    "width": 80,
+    "height": 80,
+    "originalBytes": 4976,
+    "variants": []
+  },
+  "/assets/shape-2-fe5a49022029.png": {
+    "width": 493,
+    "height": 373,
+    "originalBytes": 9967,
+    "variants": []
+  },
+  "/assets/tourex-team-01-a1717829adca.png": {
+    "width": 496,
+    "height": 550,
+    "originalBytes": 97520,
+    "variants": [
+      {
+        "local": "/assets/perf-2b0ad7182608ce96-320.webp",
+        "width": 320,
+        "bytes": 17580
+      },
+      {
+        "local": "/assets/perf-0fee5a26731a443e-496.webp",
+        "width": 496,
+        "bytes": 45086
+      }
+    ]
+  },
+  "/assets/tourex-team-02-c259c75b4440.png": {
+    "width": 496,
+    "height": 550,
+    "originalBytes": 60655,
+    "variants": [
+      {
+        "local": "/assets/perf-7b5e17271530f668-320.webp",
+        "width": 320,
+        "bytes": 15084
+      },
+      {
+        "local": "/assets/perf-d724208ae40a8f85-496.webp",
+        "width": 496,
+        "bytes": 23314
+      }
+    ]
+  },
+  "/assets/tourex-team-05-45f24d0bc09e.png": {
+    "width": 496,
+    "height": 555,
+    "originalBytes": 83975,
+    "variants": [
+      {
+        "local": "/assets/perf-db829a3efaa43bc3-320.webp",
+        "width": 320,
+        "bytes": 16194
+      },
+      {
+        "local": "/assets/perf-ab0e565a31371d34-496.webp",
+        "width": 496,
+        "bytes": 25182
+      }
+    ]
+  },
+  "/assets/whatsapp-7d5475d943c1.png": {
+    "width": 360,
+    "height": 654,
+    "originalBytes": 69499,
+    "variants": [
+      {
+        "local": "/assets/perf-45dc63b6fbc7fe05-320.webp",
+        "width": 320,
+        "bytes": 117776
+      },
+      {
+        "local": "/assets/perf-ef3edef68ec14cc1-360.webp",
+        "width": 360,
+        "bytes": 69644
+      }
+    ]
+  },
+  "/assets/whatsapp-welcome-popup-87ed4327d8bd.png": {
+    "width": 360,
+    "height": 654,
+    "originalBytes": 74582,
+    "variants": [
+      {
+        "local": "/assets/perf-94d0fc6e2906f39b-320.webp",
+        "width": 320,
+        "bytes": 110676
+      },
+      {
+        "local": "/assets/perf-2dbe1ae23b391d8e-360.webp",
+        "width": 360,
+        "bytes": 75020
+      }
+    ]
+  }
+}

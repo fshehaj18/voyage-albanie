@@ -25,7 +25,13 @@ Files:
 - `server.mjs`: static hosting, search, taxonomy index and local submissions.
 - `reference/`: original source captures, page/asset inventories, screenshots and verification scripts. Reference and submission files are not publicly served.
 
-Run `npm run refresh` to recapture the live pages and download fresh copies of assets, including files whose URLs have not changed. Without `--refresh`, `node reference/clone.mjs` reuses local captures and downloads. Review the resulting Git diff and `reference/assets.json` for capture failures before using an update.
+Run `npm ci` before using the development tools. Run `npm run refresh` to recapture the live pages, download fresh copies of assets (including files whose URLs have not changed), and apply the performance optimizations. Without `--refresh`, `node reference/clone.mjs` reuses local captures and downloads. Review the resulting Git diff and `reference/assets.json` for capture failures before using an update.
+
+`npm run optimize` generates compressed WebP variants up to 1920 pixels wide, adds responsive image sources and dimensions, lazy-loads content images, exposes and preloads the first hero image in HTML, defers scripts in dependency order, and generates minified CSS with `font-display: swap`. Original captures and assets remain available. Generated images and CSS use content hashes; commit them together with the pages and the manifests `reference/image-variants.json` and `reference/optimized-css.json`. Repeat runs reuse the generated images. The server requires no image-processing dependencies at runtime.
+
+The included Node server negotiates Brotli/gzip for HTML, CSS, JavaScript and SVG, validates cached files with ETags, and caches generated assets for a year. HTML revalidates on each visit. If hosting these files on another server or CDN, configure compression and cache headers there as well; `server.mjs` settings only apply when running this server.
+
+With a server running on port 4176, `npm run test:performance` measures desktop/mobile transfers, image dimensions, layout shifts and image loading; `npm run test:http` checks compression, caching and private file protection. Set `SITE_URL` to test another address. Use `node reference/performance.mjs --baseline` before a change to record a comparison. These unthrottled local measurements are not Lighthouse scores.
 
 Run `npm run check` for JavaScript syntax checks and `npm run audit:pages` to audit all internal page links. For browser verification, install the pinned development dependency and Chromium:
 

@@ -19,6 +19,8 @@ playwright-report/
 !/reference/*.mjs
 !/reference/pages.json
 !/reference/assets.json
+!/reference/image-variants.json
+!/reference/optimized-css.json
 
 # Editor and operating system files
 .vscode/

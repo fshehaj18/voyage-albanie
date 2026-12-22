@@ -3,7 +3,7 @@ import {readFile,writeFile,unlink} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 const browser=await chromium.launch({headless:true});
-const origin='http://localhost:4175';
+const origin=process.env.SITE_URL||'http://localhost:4175';
 const report={pages:[],errors:[],failed:[],external:[]};
 const context=await browser.newContext({viewport:{width:1440,height:1000}});
 const page=await context.newPage();
